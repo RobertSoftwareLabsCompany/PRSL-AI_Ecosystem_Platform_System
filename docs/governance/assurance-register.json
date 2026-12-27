@@ -74,7 +74,7 @@
     {
       "id": "G-10",
       "title": "RSL Platform Capability Architecture (RPCA) — local capability runtime",
-      "status": "public_architecture_and_contracts_documented_private_implementation_validation_pending_production_conformance_pending",
+      "status": "public_architecture_documented_private_runtime_and_ci_maintained_outside_public_repo_production_conformance_pending",
       "evidence": [
         "docs/standards/provider-independence-standard.md",
         "docs/standards/provider-adapter-contract.schema.json",
