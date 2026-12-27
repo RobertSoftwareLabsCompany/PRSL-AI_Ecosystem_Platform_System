@@ -1,8 +1,8 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://schemas.robertsoftwarelabs.example/prsl-ai/local-adapter-contract/1.2.0",
-  "title": "RSL Local Adapter Runtime Descriptor",
-  "description": "Machine-readable runtime descriptor matching the PRSL-AI local CapabilityAdapter contract. Only local deterministic, non-AI, AI, or hybrid implementations are allowed. Network, cloud, remote execution, credentials, and external provider configuration are not part of this descriptor.",
+  "title": "RSL Proposed Local Adapter Descriptor Schema",
+  "description": "Public architectural schema proposal for describing local adapter capabilities. This schema defines contract vocabulary only; it does not include or prove the existence of an executable runtime, adapter, or conformance result. Network, cloud, remote execution, credentials, and external provider configuration are outside this proposed descriptor.",
   "type": "object",
   "additionalProperties": false,
   "required": [
