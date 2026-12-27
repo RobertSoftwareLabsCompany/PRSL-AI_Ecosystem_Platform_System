@@ -221,12 +221,15 @@ An exception MUST identify the requirement, affected system, necessity, data/sec
 
 No exception may override **Accessibility and Inclusion with Privacy by Default**, transfer system identity or policy ownership to an implementation, or introduce cloud/remote execution into this architecture.
 
-## 12. Current implementation status
+## 12. Implementation status and publication boundary
 
-The repository contains a TypeScript local-only capability runtime prototype with system-owned contracts, a policy-aware resolver, immutable local adapter descriptors, a deterministic offline adapter, source-level network-boundary tests, resolver policy tests, and a runnable local demonstration. The AI conformance suite uses a local AI-classified test double; it does not validate a real local AI engine or model.
+This public repository publishes the proposed architecture, standards, decision records, and machine-readable contract schema. It does not contain the executable RPCA runtime, private adapter implementations, runtime test suite, demo programs, or private build configuration.
 
-The implementation and its limits are mapped in [Local Capability Runtime Architecture](../architecture/capability-runtime.md). CI type-checks and executes runtime tests alongside documentation validation. This prototype does not claim production readiness, a production local AI engine, persistent cross-process registry, dynamic plugin installation, an OS-level network sandbox, or deployment-level security/privacy/accessibility conformance.
+The executable implementation is maintained in the designated private PRSL-AI Ecosystem Platform repository. Its implementation status, CI results, security findings, and modality-specific conformance must be evaluated there by authorized maintainers. This public repository does not independently verify or certify those results.
 
+The presence of a capability identifier, modality value, schema, or proposed standard does not establish that an implementation exists. In particular, text, image, audio, video, structured-data, streaming, and tool-invocation support must each be demonstrated by an eligible adapter and conformance evidence before being described as implemented or available.
+
+The architecture remains Proposed until the RSL architecture authority explicitly approves it. No production readiness, production local AI engine, persistent registry, dynamic plugin installation, OS-level network sandbox, or deployment-level security/privacy/accessibility conformance is claimed here.
 ## 13. Related records
 
 - [Local Adapter Contract Schema](provider-adapter-contract.schema.json)
