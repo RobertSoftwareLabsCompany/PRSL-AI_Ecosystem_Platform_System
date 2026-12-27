@@ -52,6 +52,16 @@ class AIAndProviderIndependenceArtifactTests(unittest.TestCase):
         self.assertEqual(schema["properties"]["network"]["properties"]["required"]["const"], False)
         self.assertEqual(schema["properties"]["network"]["properties"]["egressPolicy"]["const"], "none")
 
+    def test_schema_patterns_accept_canonical_local_identifiers(self):
+        schema = json.loads(SCHEMA.read_text(encoding="utf-8"))
+        self.assertRegex("rsl.local.adapter", schema["properties"]["adapterId"]["pattern"])
+        self.assertRegex("text.summarization", schema["properties"]["capabilityIds"]["items"]["pattern"])
+        self.assertRegex("1.2.0", schema["properties"]["contractVersion"]["pattern"])
+        self.assertRegex(
+            "local:apple.keychain",
+            schema["properties"]["providerDependency"]["properties"]["providerReference"]["pattern"],
+        )
+
     def test_assurance_schema_requires_g10(self):
         schema = json.loads(ASSURANCE_SCHEMA.read_text(encoding="utf-8"))
         self.assertIn("G-10", schema["properties"]["records"]["items"]["properties"]["id"]["enum"])
