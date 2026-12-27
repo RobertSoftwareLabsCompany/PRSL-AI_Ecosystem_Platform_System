@@ -21,6 +21,8 @@ This glossary defines the canonical names and meanings used by PRSL-AI Ecosystem
 | iApps | Intelligent applications integrated into the iRiel experience | Do not create an alternative application category |
 | i.F.Ms | iRiel Foundation Models | Use for the foundation-model domain within iRiel |
 | Maestro Resonance | iRiel intelligence orchestration architecture | Do not classify it as a PRSL-AI Platform component |
+| iShortcuts | The transversal PRSL-AI Ecosystem mechanism for messaging, workflow automation, and capability discovery; it maintains its own component registry without becoming an independent product or authority | Use for the ecosystem component; do not confuse it with an individual iShortcut invocation definition |
+| iShortcut | A governed invocation definition that resolves to an existing Intent, capability, Skill, or Workflow | Use the singular term for an invocation definition, not the ecosystem messenger |
 
 ## 4. Core architectural terms
 
@@ -60,3 +62,6 @@ These statements are not interchangeable:
 ## 7. Change control
 
 Changes to canonical entity names or definitions require an accepted ADR and updates to affected documents. Search the repository for prior terms before changing a canonical name.
+
+
+Internal architectural traceability baseline: v.RSL_iAMR1. It is distinct from public v6.00.0 and Foundation ID vAFRSLI1.
