@@ -125,3 +125,18 @@ The current architecture does not establish:
 ## 7. Status
 
 The entity definitions and separation of responsibilities in this document are confirmed architectural direction. Detailed component specifications, executable contracts, and implementation status must be tracked separately. See [Dependency Rules](dependency-rules.md) and the [Component Catalog](component-catalog.md) for additional boundaries and status.
+
+
+## 8. Transversal ecosystem communication
+
+The ecosystem uses **iShortcuts** as a transversal messaging, workflow-automation, and capability-discovery mechanism. It enables peer systems and components to communicate through explicit, versioned contracts without turning the messenger into an owner of their internal capabilities or state.
+
+iShortcuts is not a separate product, an independent peer system, or a replacement for the owning systems. It is shared ecosystem infrastructure used by those systems. Its own component registry is a technical inventory, not a separate architectural authority.
+
+The communication model is peer-oriented: systems retain their own identity, lifecycle, data, and decision authorities. iShortcuts provides governed communication and handoff; it does not centralize system ownership or make every component depend directly on every other component.
+
+Capability discovery is not authorization. iShortcuts may discover and describe a capability, but the capability-owning system and its designated authorities decide whether a principal may invoke it. Maestro Resonance remains part of iRiel AI and owns iRiel-specific intelligence orchestration; it is not moved into Platform Core or iShortcuts.
+
+For iRiel AI, the Core System remains on-device. No Cloud Core, Cloud Identity, Cloud Memory, or Cloud Continuity is introduced, and no remote fallback may silently execute Core responsibilities. Any separately authorized adapter operation must remain bounded, explicit, and replaceable.
+
+Internal traceability baseline: v.RSL_iAMR1. This identifier does not replace public architecture release identifiers, vAFRSLI1, domain IDs, or component and contract versions.
