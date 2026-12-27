@@ -1,18 +1,20 @@
-# Local Capability Runtime Architecture
+# RPCA Capability Architecture
 
 - **Architecture:** RSL Platform Capability Architecture (RPCA)
 - **Platform placement:** PRSL-AI Ecosystem Platform
-- **Runtime profile:** Local-only / offline-capable
-- **Implementation:** TypeScript prototype
-- **Status:** Executable prototype; production conformance pending
+- **Public document status:** Proposed architecture and publication boundary
+- **Executable implementation:** Maintained in the private platform repository; not included here
+- **Production conformance:** Not claimed
 
 ## Purpose
 
-Provide a platform-owned, capability-first execution boundary for approved PRSL-AI platform capabilities. The runtime executes registered implementations in the local process. It has no cloud client, remote adapter, network transport, hosted dependency, or remote execution path.
+RPCA defines a platform-owned, capability-first architecture for selecting replaceable implementations behind stable system-owned contracts. It establishes boundaries between capability meaning, implementation technology, execution locality, and the authority of the consuming system.
 
-This runtime is a shared platform foundation. It does not absorb the identity, personal state, memory, policy authority, or lifecycle of independent products such as iRiel AI or Agent PRSL-AI.
+This public document describes architecture only. Runtime source code, private adapters, runtime tests, executable examples, dependency manifests, build configuration, and implementation-specific security details are not published in this repository.
 
-## Runtime dependency direction
+RPCA does not absorb the identity, personal state, memory, policy authority, consent authority, or lifecycle of independent products such as iRiel AI or Agent PRSL-AI. The consuming system remains responsible for authorization, purpose limitation, data classification, consent, and the decision to permit any data processing.
+
+## Architectural dependency direction
 
 ```text
 Consuming system
@@ -21,67 +23,76 @@ Consuming system
 System-owned capability contract
       |
       v
-Consuming-system authorization
+Consuming-system policy and authorization
       |
       v
-Local Capability Resolver / in-process registry
+Capability resolution boundary
       |
       v
-Local adapter interface
+Replaceable implementation adapter
       |
       +--> Deterministic implementation
       +--> Non-AI implementation
       +--> Local AI implementation
-      +--> Local hybrid implementation
+      +--> Local hybrid implementation (local components only)
 ```
 
-Every adapter descriptor MUST declare schema version `1.2.0` and `locality: "local"`; the resolver validates both at registration. Remote and hybrid-network execution are not valid adapter modes. A hybrid implementation may combine local deterministic and local AI components, but it must remain entirely on-device or on the local host.
+Discovery, registration, or availability never grants permission to execute. An implementation cannot authorize itself or expand the consuming system's permissions.
 
-## Executable components
+## Capability and modality model
 
-| Component | Source | Responsibility |
-|---|---|---|
-| Capability contracts | `src/architecture/core/contracts.ts` | Typed capability identity, versions, input/output validation, execution profile, authorization context, local adapter descriptors, and normalized failures |
-| Local resolver and registry | `src/architecture/core/resolver.ts` | Snapshots definitions and adapters, rejects invalid/non-local descriptors, validates invocations, enforces authorization and consent, selects a compatible local implementation, and validates output |
-| Replaceable adapter port | `CapabilityAdapter<TInput, TOutput>` | Keeps local implementation details behind a stable typed boundary |
-| Runtime descriptor schema | `docs/standards/provider-adapter-contract.schema.json` | JSON Schema 1.2.0 mirrors the typed runtime descriptor and permits only `locality: "local"` |
-| Deterministic local adapter | `src/architecture/adapters/deterministic-text-summary.ts` | Provides a reproducible local implementation with no network dependency |
-| Runtime boundary tests | `tests/runtime/architecture-boundaries.test.ts` | Rejects network imports and common network APIs in adapter source and external imports in Core/adapters |
-| Resolver tests | `tests/runtime/resolver.test.ts` | Verifies local execution, authorization denial, consent, invalid input/output, version mismatch, cancellation, immutable snapshots, duplicate IDs, malformed descriptors, and rejection of remote/hybrid descriptors |
-| Adapter conformance tests | `tests/runtime/adapter-conformance.test.ts` | Exercises the same contract for a local AI-classified test double; it does not claim a real model is integrated |
+A capability contract is expected to define:
 
-The resolver owns an immutable in-memory registry snapshot for its lifetime. Registry discovery is descriptive only; it does not grant authorization. Registration is limited to adapters explicitly supplied by trusted local composition code. No dynamic module download or remote adapter discovery is supported.
+- Stable capability identifier and contract version.
+- Input/output schemas and bounded payload sizes.
+- Required modality and optional features.
+- Data classification and purpose constraints.
+- Locality and resource constraints.
+- Timeout, cancellation, and normalized failure semantics.
+- Compatibility, deprecation, and migration policy.
 
-## Local execution invariants
+The architecture can describe modality classes such as text, image, audio, video, and structured data. These are vocabulary and negotiation dimensions, not claims that a working adapter exists. Each modality and feature requires its own implementation, tests, and conformance evidence.
 
-1. All registered adapters MUST declare local execution.
-2. Remote and hybrid-network adapter descriptors MUST be rejected at registration.
-3. Core contracts MUST NOT expose network permission or remote-processing permission fields.
-4. Capability execution MUST NOT call cloud APIs or external network services.
-5. Adapter source MUST NOT import network clients or invoke common network APIs.
-6. No cloud account, remote identity provider, hosted database, or internet connection is required to construct or execute the runtime.
-7. Authorization is evaluated by the consuming system before execution; discovery and registration never authorize invocation.
-8. Restricted data is processed only by the local implementation selected under the consuming system's policy.
-9. Input and output are validated against the capability-owned contract.
-10. Cancellation is cooperative and adapters must honor the supplied `AbortSignal`.
+| Modality / feature | Public architectural status |
+|---|---|
+| Text | Defined as a contract modality; implementation status is not evidenced by this public repository |
+| Image | Contract vocabulary only; implementation not claimed |
+| Audio | Contract vocabulary only; implementation not claimed |
+| Video | Contract vocabulary only; implementation not claimed |
+| Structured data | Contract vocabulary only; implementation not claimed |
+| Streaming, cancellation, structured output, tool invocation | Negotiated features; support must be verified per adapter |
 
-## Run locally
+## Locality and provider independence
 
-Requires Node.js 20 or newer. Dependencies are development-only and are installed from the repository lock/configuration; runtime execution does not require an internet connection after the development dependencies are present.
+The proposed local-first profile keeps execution independent of external providers and network availability. Software/model acquisition is a separate lifecycle from inference and requires its own integrity, provenance, licensing, storage, and authorization controls. Permission to acquire an artifact does not authorize remote processing.
 
-```bash
-npm install --ignore-scripts --no-audit --no-fund
-npm run typecheck
-npm test
-npm run demo
-```
+A local execution label alone is not proof of privacy or security. Storage, process isolation, update channels, telemetry, artifact integrity, and operating-system enforcement require separate controls. Source-level checks are not a complete sandbox.
 
-The demo executes `text.summarization` through the deterministic local adapter and prints a normalized result.
+## Security and human-control invariants
 
-## Security boundary and limitations
+1. The consuming system retains authority over identity, authorization, consent, data access, retention, export, deletion, and disclosure.
+2. Discovery and registration are descriptive operations, not authorization.
+3. Data is minimized to the documented purpose.
+4. Model output and adapter output are untrusted until validated by the consuming system.
+5. No implementation may silently fall back to remote processing.
+6. Optional AI must not become a prerequisite for essential accessible functionality.
+7. Accessibility and inclusion must be assessed across setup, consent, status, errors, degraded behavior, and recovery.
+8. Personal identity, memory, and continuity remain owned by the product that defines them.
 
-The source-level boundary tests prevent common accidental network dependencies; they are not a complete sandbox and cannot prove that arbitrary malicious JavaScript is unable to access operating-system networking. Only trusted, reviewed, locally packaged adapters may be registered. A deployment requiring a hard no-network guarantee MUST additionally enforce operating-system or process-level network denial. The runtime itself does not create that OS sandbox.
+## Publication and evidence policy
 
-This is an executable repository prototype, not a production service or a security certification. It does not include persistent cross-process registry storage, dynamic plugin installation, credential retrieval, automatic fallback, retries, circuit breakers, or a production local AI engine. No production AI adapter is included. The AI conformance test uses a local test double only.
+The private platform repository is the source for executable implementation and runtime validation. This public repository is limited to approved architecture, specifications, standards, schemas, and decision records.
 
-Production adoption requires approved contracts, full schema validation, real adapter conformance, platform-specific security/privacy/accessibility evidence, and validation in each target runtime.
+A public claim that a capability is implemented requires reviewable evidence explicitly approved for publication. A schema entry, directory name, architecture diagram, proposed standard, or documentation-validation pass is not runtime conformance evidence.
+
+## Current non-claims
+
+This document does not claim:
+
+- A production capability resolver or orchestration runtime.
+- A production AI engine or a working adapter for every listed modality.
+- Persistent registry storage or dynamic adapter installation.
+- An operating-system network sandbox.
+- Automatic fallback, retries, or circuit breakers.
+- Production security, privacy, accessibility, or inclusion certification.
+- Institutional approval of this proposed architecture.
