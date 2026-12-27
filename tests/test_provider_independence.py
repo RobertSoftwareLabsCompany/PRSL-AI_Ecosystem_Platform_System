@@ -14,13 +14,8 @@ class AIAndProviderIndependenceArtifactTests(unittest.TestCase):
     def test_standard_defines_local_ai_and_provider_independence(self):
         content = STANDARD.read_text(encoding="utf-8")
         required_phrases = (
-            "AI-Agnostic",
-            "Provider-Agnostic",
-            "Local-First",
-            "Capability-first design",
-            "model family",
-            "deterministic",
-            "non-AI",
+            "AI-Agnostic", "Provider-Agnostic", "Local-First", "Capability-first design",
+            "model family", "deterministic", "non-AI",
             "Accessibility and Inclusion with Privacy by Default",
             "Human First. Privacy By Default. Technology Adapters.",
             "iRiel AI remains an independent Personal Intelligence Environment",
@@ -56,7 +51,6 @@ class AIAndProviderIndependenceArtifactTests(unittest.TestCase):
                          ["none", "local-resource"])
         self.assertEqual(schema["properties"]["network"]["properties"]["required"]["const"], False)
         self.assertEqual(schema["properties"]["network"]["properties"]["egressPolicy"]["const"], "none")
-        self.assertEqual(schema["properties"]["implementationFeatures"]["properties"]["offlineExecution"]["const"], True)
 
     def test_assurance_schema_requires_g10(self):
         schema = json.loads(ASSURANCE_SCHEMA.read_text(encoding="utf-8"))

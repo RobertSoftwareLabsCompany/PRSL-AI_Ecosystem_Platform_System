@@ -30,7 +30,7 @@
     "implementationFeatures": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["modalities", "streaming", "structuredOutput", "cancellation", "offlineExecution"],
+      "required": ["modalities", "streaming", "structuredOutput", "cancellation"],
       "properties": {
         "modalities": {
           "type": "array", "minItems": 1, "uniqueItems": true,
@@ -40,7 +40,6 @@
         "structuredOutput": { "type": "boolean" },
         "cancellation": { "type": "boolean" },
         "toolInvocation": { "type": "boolean" },
-        "offlineExecution": { "const": true },
         "tokenAccounting": { "enum": ["unavailable", "estimated", "measured", "not-applicable"] }
       }
     },
