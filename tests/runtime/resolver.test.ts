@@ -157,7 +157,7 @@ test("resolver rejects duplicate adapter identifiers at registration", () => {
 test("resolver rejects unsupported adapter descriptor schema versions", () => {
   const adapter = new DeterministicTextSummaryAdapter();
   const unsupported = {
-    descriptor: { ...adapter.descriptor, schemaVersion: "1.1.0" },
+    descriptor: { ...adapter.descriptor, schemaVersion: "1.1.0" } as unknown as AdapterDescriptor,
     execute: adapter.execute.bind(adapter),
   };
   assert.throws(
