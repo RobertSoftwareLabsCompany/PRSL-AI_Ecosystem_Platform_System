@@ -57,6 +57,8 @@ class AIAndProviderIndependenceArtifactTests(unittest.TestCase):
         self.assertRegex("rsl.local.adapter", schema["properties"]["adapterId"]["pattern"])
         self.assertRegex("text.summarization", schema["properties"]["capabilityIds"]["items"]["pattern"])
         self.assertRegex("1.2.0", schema["properties"]["contractVersion"]["pattern"])
+        self.assertNotRegex("rsl/remote", schema["properties"]["adapterId"]["pattern"])
+        self.assertNotRegex("provider:cloud", schema["properties"]["providerDependency"]["properties"]["providerReference"]["pattern"])
         self.assertRegex(
             "local:apple.keychain",
             schema["properties"]["providerDependency"]["properties"]["providerReference"]["pattern"],
