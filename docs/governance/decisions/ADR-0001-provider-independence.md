@@ -9,7 +9,7 @@
 
 Provider independence alone is insufficient. A system may avoid vendor lock-in and still become dependent on a specific model, model family, AI technique, inference engine, or proprietary AI runtime.
 
-Robert Software Labs requires AI-agnostic and provider-agnostic architecture with local execution. The RSL Platform Capability Architecture (RPCA) is the platform-level architecture implementing this decision. System capabilities, domain contracts, identity, policy, memory, continuity, and lifecycle must remain independent of the intelligence implementation and platform resource that supplies it. Cloud execution, remote processing, network-backed adapters, hosted services, and external service dependencies are excluded.
+Robert Software Labs requires AI-agnostic and provider-agnostic architecture with local execution. The RSL Platform Capability Architecture (RPCA) is the proposed platform-level architecture for implementing this decision; its executable implementation is maintained separately in the private platform repository. System capabilities, domain contracts, identity, policy, memory, continuity, and lifecycle must remain independent of the intelligence implementation and platform resource that supplies it. Cloud execution, remote processing, network-backed adapters, hosted services, and external service dependencies are excluded.
 
 ## Options considered
 
@@ -59,11 +59,11 @@ No AI paradigm, model, model family, operating system, hardware vendor, database
 
 - Publish the proposed local-first AI-agnostic and provider-agnostic standard.
 - Version the local adapter descriptor schema.
-- Add artifact-level tests for core and network-boundary invariants.
-- Add full JSON Schema instance validation and dependency/naming scans.
-- Add capability contract suites, deterministic fakes, feature-negotiation tests, and adapter conformance tests.
+- Maintain executable source, runtime tests, and build configuration only in the private platform repository.
+- Add full JSON Schema instance validation and dependency/naming scans to private CI.
+- Add capability contract suites, deterministic fakes, feature-negotiation tests, and adapter conformance tests in private CI.
 - Demonstrate replacement of a local implementation without changes to core capability contracts.
-- Do not claim runtime conformance until tests execute against supported real local implementations.
+- Do not claim runtime conformance in public documentation until authorized evidence has been reviewed and approved for publication.
 
 ## Related decisions
 

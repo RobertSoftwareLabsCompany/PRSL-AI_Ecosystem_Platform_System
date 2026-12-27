@@ -30,7 +30,7 @@ It does not claim that software components, runtime security controls, legal rig
 | Threat modeling | Platform-specific architecture threat assessment and control verification matrix documented | [Platform Threat Assessment](../security/platform-architecture-threat-assessment.md) |
 | Intellectual property | Publication, permissions, contributor rights, copyright, trademark, and third-party policy documented | [IP and Publication Policy](../legal/intellectual-property-and-publication-policy.md) |
 | Assurance traceability | Machine-readable status and evidence paths | [Assurance Register](assurance-register.json) |
-| AI and provider independence | Proposed capability-first standard, replaceable adapter descriptor, ADR, and artifact-level tests published; institutional approval and runtime conformance remain open | [RSL AI-Agnostic and Provider-Agnostic Architecture Standard](../standards/provider-independence-standard.md) |
+| AI and provider independence | Proposed capability-first standard, replaceable adapter descriptor, ADR, and documentation checks published; private runtime validation and institutional approval remain open | [RSL AI-Agnostic and Provider-Agnostic Architecture Standard](../standards/provider-independence-standard.md) |
 
 ## 4. Targeted gap disposition
 
@@ -71,19 +71,17 @@ It does not claim that software components, runtime security controls, legal rig
 - **Closure evidence:** Signed/recorded rights-holder confirmation, approved license and contributor terms, verified trademark/legal details, completed third-party inventory, and approval record.
 - **Do not do:** Claim enforceability, ownership, registration, or license compatibility without evidence.
 
-### G-10 — RSL Platform Capability Architecture (RPCA) — local capability runtime
+### G-10 — RSL Platform Capability Architecture (RPCA)
 
 - **Priority:** Critical
-- **Status:** Local-only runtime implementation pending CI validation; production conformance pending
-- **Completed work:** Capability-first typed contracts, policy-aware local resolution, immutable local adapter descriptors, deterministic offline adapter, source-level network-boundary tests, resolver policy tests, and a runnable local demonstration.
+- **Status:** Public architecture and proposed contracts documented; executable implementation is maintained in the private platform repository; validation and production conformance remain pending.
+- **Public scope:** This repository contains the approved-to-disclose architecture, proposed standard, ADR, and adapter descriptor schema only. It does not publish runtime source, runtime tests, executable examples, dependency manifests, or private build instructions.
 - **Primary artifact:** [RSL AI-Agnostic and Provider-Agnostic Architecture Standard](../standards/provider-independence-standard.md).
-- **Executable implementation:** [Local Capability Runtime Architecture](../architecture/capability-runtime.md), `src/architecture/core/`, `src/architecture/adapters/`, and `examples/local-capability.ts`.
-- **Supporting evidence:** [Runtime tests](../../tests/runtime/architecture-boundaries.test.ts), [local adapter descriptor schema](../standards/provider-adapter-contract.schema.json), [AI and Provider Independence ADR](decisions/ADR-0001-provider-independence.md), and [assurance register](assurance-register.json).
-- **Approval pending:** RSL architecture authority acceptance of the local-first standard and ADR; assignment of the standards steward and exception authority.
-- **Implementation remaining:** Persistent cross-process local registry if required by the approved lifecycle; full JSON Schema instance validation; production local AI adapters; real adapter replacement tests; and deployment-specific security, privacy, and accessibility evidence.
-- **Closure evidence:** Accepted standard and ADR; successful runtime and schema conformance tests; real local adapter evidence; demonstrated replacement of local implementations without core contract changes; reviewed portability, privacy, accessibility, and exit evidence.
-- **Do not do:** Claim cloud execution, remote adapters, production readiness, a production local AI engine, OS-level network isolation, or security certification from prototype code and tests alone.
-
+- **Supporting artifacts:** [RPCA Capability Architecture](../architecture/capability-runtime.md), [local adapter descriptor schema](../standards/provider-adapter-contract.schema.json), [AI and Provider Independence ADR](decisions/ADR-0001-provider-independence.md), [component catalog](../architecture/component-catalog.md), and [assurance register](assurance-register.json).
+- **Approval pending:** RSL architecture authority acceptance of the proposed standard and ADR; assignment of the standards steward and exception authority.
+- **Implementation and validation remaining:** Review the private implementation, execute its CI and security tests, complete schema instance validation, verify adapter provenance and lifecycle, validate real modality-specific adapters, and collect deployment-specific security, privacy, accessibility, and inclusion evidence.
+- **Closure evidence:** Accepted standard and ADR; successful private runtime and schema conformance tests; verified local adapter replacement; documented modality-level evidence; reviewed portability, privacy, accessibility, and exit evidence.
+- **Do not do:** Infer runtime readiness from public specifications, claim public CI validates private runtime code, or claim production AI, OS-level network isolation, or security certification without evidence.
 ## 5. Other gaps retained
 
 ### G-02 — Platform Core specification
