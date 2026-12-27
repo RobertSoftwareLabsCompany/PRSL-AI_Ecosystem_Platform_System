@@ -30,7 +30,7 @@ It does not claim that software components, runtime security controls, legal rig
 | Threat modeling | Platform-specific architecture threat assessment and control verification matrix documented | [Platform Threat Assessment](../security/platform-architecture-threat-assessment.md) |
 | Intellectual property | Publication, permissions, contributor rights, copyright, trademark, and third-party policy documented | [IP and Publication Policy](../legal/intellectual-property-and-publication-policy.md) |
 | Assurance traceability | Machine-readable status and evidence paths | [Assurance Register](assurance-register.json) |
-| AI and provider independence | Proposed capability-first standard, replaceable adapter descriptor, ADR, and artifact-level tests published; institutional approval and runtime conformance remain open | [RSL AI-Agnostic and Provider-Agnostic Architecture Standard](../standards/provider-independence-standard.md) |
+| AI and provider independence | Proposed capability-first standard, replaceable adapter descriptor, ADR, and documentation checks published; private runtime validation and institutional approval remain open | [RSL AI-Agnostic and Provider-Agnostic Architecture Standard](../standards/provider-independence-standard.md) |
 
 ## 4. Targeted gap disposition
 
