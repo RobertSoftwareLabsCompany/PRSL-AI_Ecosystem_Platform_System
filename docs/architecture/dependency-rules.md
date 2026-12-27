@@ -87,3 +87,23 @@ Before approving a dependency, answer:
 ## 9. Status
 
 The ownership and independence rules in this document record confirmed architectural constraints. Concrete module graphs, deployment dependencies, and executable enforcement mechanisms require separate implementation evidence.
+
+
+## 10. iShortcuts as transversal communication infrastructure
+
+iShortcuts provides ecosystem-level messaging, workflow automation, and capability discovery. It is a shared communication and handoff mechanism, not an independent product or an authority over the systems it connects.
+
+The following rules apply:
+
+1. Systems communicate through explicit, versioned message and capability contracts.
+2. iShortcuts may route messages and coordinate workflow handoffs, but the owning system retains authority over its capability, state, lifecycle, and execution result.
+3. Discovery, visibility, routing, and handoff do not grant permission or authorization.
+4. The owning system's identity, policy, consent, security, and execution authorities remain responsible for their respective decisions.
+5. Peer systems must not acquire implicit dependencies on one another merely because they share iShortcuts.
+6. Avoid all-to-all implementation coupling. Use documented contracts and bounded adapters.
+7. Failure or unavailability of an unrelated peer system must not disable local core functionality.
+8. iShortcuts must not become a mandatory cloud service or a remote execution fallback for iRiel AI Core responsibilities.
+
+For iRiel AI, Maestro Resonance remains product-specific orchestration. iShortcuts can deliver approved messages, workflow events, and discovered capability descriptions to the iRiel boundary; Maestro and the applicable iRiel authorities decide what happens next.
+
+Internal traceability baseline: v.RSL_iAMR1. The baseline is distinct from public release versions and the Architectural Foundation identifier vAFRSLI1.
