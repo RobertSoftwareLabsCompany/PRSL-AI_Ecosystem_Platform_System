@@ -67,3 +67,19 @@ Before a platform responsibility area is treated as a concrete component, its sp
 - **Validated** requires evidence against explicit acceptance criteria.
 
 Do not infer a higher status from a lower one.
+
+## 7. Transversal ecosystem component — iShortcuts
+
+iShortcuts is shared ecosystem communication infrastructure, not an independent product or peer system. Its responsibilities are:
+
+- Messaging and routing of governed events, requests, responses, notifications, and handoffs.
+- Workflow discovery, automation, coordination, and lifecycle tracking.
+- Capability discovery and publication of canonical capability metadata to authorized consumers.
+
+The component communicates through explicit, versioned contracts. It does not own the capabilities it discovers, the workflows it coordinates, or the target execution results. Discovery, visibility, compatibility, and handoff are not authorization.
+
+The component may maintain its own registry and implementation lifecycle. That registry is separate from the Presence Mode taxonomy; registry separation does not imply architectural independence.
+
+Maestro Resonance remains part of iRiel AI. iShortcuts does not replace product-specific orchestration or the identity, policy, consent, privacy, and security authorities of connected systems.
+
+Internal traceability baseline: v.RSL_iAMR1.
