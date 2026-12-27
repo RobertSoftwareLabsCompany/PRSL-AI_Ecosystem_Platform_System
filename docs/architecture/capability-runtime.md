@@ -34,7 +34,7 @@ Local adapter interface
       +--> Local hybrid implementation
 ```
 
-Every adapter descriptor MUST declare `locality: "local"`. Remote and hybrid-network execution are not valid adapter modes. A hybrid implementation may combine local deterministic and local AI components, but it must remain entirely on-device or on the local host.
+Every adapter descriptor MUST declare schema version `1.2.0` and `locality: "local"`; the resolver validates both at registration. Remote and hybrid-network execution are not valid adapter modes. A hybrid implementation may combine local deterministic and local AI components, but it must remain entirely on-device or on the local host.
 
 ## Executable components
 
@@ -43,6 +43,7 @@ Every adapter descriptor MUST declare `locality: "local"`. Remote and hybrid-net
 | Capability contracts | `src/architecture/core/contracts.ts` | Typed capability identity, versions, input/output validation, execution profile, authorization context, local adapter descriptors, and normalized failures |
 | Local resolver and registry | `src/architecture/core/resolver.ts` | Snapshots definitions and adapters, rejects invalid/non-local descriptors, validates invocations, enforces authorization and consent, selects a compatible local implementation, and validates output |
 | Replaceable adapter port | `CapabilityAdapter<TInput, TOutput>` | Keeps local implementation details behind a stable typed boundary |
+| Runtime descriptor schema | `docs/standards/provider-adapter-contract.schema.json` | JSON Schema 1.2.0 mirrors the typed runtime descriptor and permits only `locality: "local"` |
 | Deterministic local adapter | `src/architecture/adapters/deterministic-text-summary.ts` | Provides a reproducible local implementation with no network dependency |
 | Runtime boundary tests | `tests/runtime/architecture-boundaries.test.ts` | Rejects network imports and common network APIs in adapter source and external imports in Core/adapters |
 | Resolver tests | `tests/runtime/resolver.test.ts` | Verifies local execution, authorization denial, consent, invalid input/output, version mismatch, cancellation, immutable snapshots, duplicate IDs, malformed descriptors, and rejection of remote/hybrid descriptors |

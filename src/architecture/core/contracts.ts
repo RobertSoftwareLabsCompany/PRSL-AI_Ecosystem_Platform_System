@@ -42,6 +42,7 @@ export interface CapabilityInvocation<TInput> {
 }
 
 export interface AdapterDescriptor {
+  readonly schemaVersion: "1.2.0";
   readonly adapterId: string;
   readonly capabilityIds: readonly string[];
   readonly contractVersion: string;

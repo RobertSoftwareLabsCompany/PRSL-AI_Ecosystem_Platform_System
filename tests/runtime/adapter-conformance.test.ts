@@ -12,6 +12,7 @@ import {
 import { assertAdapterConformance } from "./helpers/adapter-conformance.js";
 
 const aiTestDescriptor: AdapterDescriptor = {
+  schemaVersion: "1.2.0",
   adapterId: "test.ai.text-summary",
   capabilityIds: [textSummaryDefinition.id],
   contractVersion: textSummaryDefinition.contractVersion,

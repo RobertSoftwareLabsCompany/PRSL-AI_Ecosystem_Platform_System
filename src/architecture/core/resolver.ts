@@ -67,6 +67,7 @@ function snapshotAdapter(adapter: AnyAdapter): AnyAdapter {
   const descriptor = adapter.descriptor;
   if (
     !descriptor ||
+    descriptor.schemaVersion !== "1.2.0" ||
     typeof descriptor.adapterId !== "string" || !descriptor.adapterId.trim() ||
     !Array.isArray(descriptor.capabilityIds) || descriptor.capabilityIds.length === 0 ||
     descriptor.capabilityIds.some((id) => typeof id !== "string" || !id.trim()) ||

@@ -154,6 +154,18 @@ test("resolver rejects duplicate adapter identifiers at registration", () => {
   );
 });
 
+test("resolver rejects unsupported adapter descriptor schema versions", () => {
+  const adapter = new DeterministicTextSummaryAdapter();
+  const unsupported = {
+    descriptor: { ...adapter.descriptor, schemaVersion: "1.1.0" },
+    execute: adapter.execute.bind(adapter),
+  };
+  assert.throws(
+    () => new CapabilityResolver([textSummaryDefinition], [unsupported]),
+    /Invalid local adapter descriptor/u,
+  );
+});
+
 test("resolver rejects malformed adapter descriptors at registration", () => {
   const adapter = new DeterministicTextSummaryAdapter();
   const malformed = {
