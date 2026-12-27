@@ -74,7 +74,7 @@ It does not claim that software components, runtime security controls, legal rig
 ### G-10 — RSL Platform Capability Architecture (RPCA)
 
 - **Priority:** Critical
-- **Status:** Public architecture and proposed contracts documented; executable implementation is maintained in the private platform repository; validation and production conformance remain pending.
+- **Status:** Public architecture and proposed contracts documented; executable implementation and CI are maintained in the private platform repository; production conformance remains pending.
 - **Public scope:** This repository contains the approved-to-disclose architecture, proposed standard, ADR, and adapter descriptor schema only. It does not publish runtime source, runtime tests, executable examples, dependency manifests, or private build instructions.
 - **Primary artifact:** [RSL AI-Agnostic and Provider-Agnostic Architecture Standard](../standards/provider-independence-standard.md).
 - **Supporting artifacts:** [RPCA Capability Architecture](../architecture/capability-runtime.md), [local adapter descriptor schema](../standards/provider-adapter-contract.schema.json), [AI and Provider Independence ADR](decisions/ADR-0001-provider-independence.md), [component catalog](../architecture/component-catalog.md), and [assurance register](assurance-register.json).
