@@ -74,28 +74,24 @@
     {
       "id": "G-10",
       "title": "RSL Platform Capability Architecture (RPCA) — local capability runtime",
-      "status": "local_only_runtime_implementation_pending_ci_validation_production_conformance_pending",
+      "status": "public_architecture_and_contracts_documented_private_implementation_validation_pending_production_conformance_pending",
       "evidence": [
         "docs/standards/provider-independence-standard.md",
         "docs/standards/provider-adapter-contract.schema.json",
         "docs/governance/decisions/ADR-0001-provider-independence.md",
-        "src/architecture/core/contracts.ts",
-        "src/architecture/core/resolver.ts",
-        "src/architecture/adapters/deterministic-text-summary.ts",
-        "tests/runtime/architecture-boundaries.test.ts",
-        "tests/runtime/resolver.test.ts",
-        "tests/runtime/adapter-conformance.test.ts",
-        "tests/test_provider_independence.py",
-        "package.json",
-        ".github/workflows/docs-validation.yml",
         "docs/architecture/capability-runtime.md",
-        "examples/local-capability.ts"
+        "docs/architecture/component-catalog.md",
+        "docs/governance/documentation-gap-register.md",
+        "tests/test_provider_independence.py",
+        ".github/workflows/docs-validation.yml"
       ],
       "external_approvals": [
         "Approve the AI-agnostic, provider-agnostic, local-first architecture standard and ADR",
         "Designate the standards steward and exception authority"
       ],
       "not_claimed": [
+        "Executable RPCA runtime in this public repository",
+        "Publicly inspectable private implementation or CI results",
         "Production-ready resolver or production orchestration runtime",
         "Production local AI engine or model integration",
         "OS-level network sandbox or proof against malicious adapter code",
