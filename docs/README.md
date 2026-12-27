@@ -10,12 +10,12 @@ This directory contains the architectural, governance, standards, integration, s
 | Architecture | Ecosystem structure, responsibilities, and system boundaries | [Ecosystem Architecture](architecture/ecosystem-architecture.md) |
 | Architecture | Platform ownership and product independence | [Platform Boundaries](architecture/platform-boundaries.md) |
 | Architecture | Dependency direction and ownership rules | [Dependency Rules](architecture/dependency-rules.md) |
-| Architecture | Executable capability contracts, resolution, adapters, and conformance boundaries | [Capability Runtime Architecture](architecture/capability-runtime.md) |
+| Architecture | Local-only executable capability contracts, resolution, adapters, and conformance | [Local Capability Runtime Architecture](architecture/capability-runtime.md) |
 | Architecture | Platform responsibilities and component status | [Component Catalog](architecture/component-catalog.md) |
 | Governance | Constitutional invariants and human-centered requirements | [Constitutional Principles](governance/constitutional-principles.md) |
 | Governance | Decision and implementation status | [Decision Status](governance/decision-status.md) |
 | Governance | ADR lifecycle and approval template | [Architecture Decision Records](governance/architecture-decision-records.md) |
-| Governance | Machine-readable disposition of G-01, G-05, G-09, and G-10 | [Assurance Register](governance/assurance-register.json) |
+| Governance | Machine-readable status and evidence | [Assurance Register](governance/assurance-register.json) |
 | Governance | Prioritized documentation and specification gaps | [Documentation Gap Register](governance/documentation-gap-register.md) |
 | Governance | Notion/GitHub authority and synchronization rules | [Source-of-Truth Governance](governance/documentation-governance-and-source-of-truth.md) |
 | Standards | ADP governance, document taxonomy, lifecycle, and approval model | [ADP Standards Governance Charter](standards/adp-standards-governance.md) |
@@ -30,7 +30,7 @@ This directory contains the architectural, governance, standards, integration, s
 | Security | Threat scenarios and modeling method | [Threat Modeling Baseline](security/threat-model.md) |
 | Security | Platform-specific architecture threat assessment | [Platform Architecture Threat Assessment](security/platform-architecture-threat-assessment.md) |
 | Security | Threat-to-control mapping and required tests | [Threat Control Verification Matrix](security/threat-control-verification-matrix.md) |
-| Legal / IP | Publication model, copyright, trademarks, and contribution rights | [Intellectual Property and Publication Policy](legal/intellectual-property-and-publication-policy.md) |
+| Legal / IP | Publication model, copyright, trademarks, and contribution rights | [Intellectual Property and Public Publication Policy](legal/intellectual-property-and-publication-policy.md) |
 | Legal / IP | Third-party license and notice inventory | [Third-Party Materials Register](legal/third-party-materials-register.md) |
 
 ## Status discipline
@@ -58,9 +58,10 @@ python3 scripts/validate_docs.py
 npm install --ignore-scripts --no-audit --no-fund
 npm run typecheck
 npm test
+npm run demo
 ~~~
 
-GitHub Actions runs the same checks on pushes, pull requests, and manual dispatch. The validator checks Markdown paths/anchors, JSON Schema document structure, assurance-register shape, required gap identifiers, and evidence paths. The TypeScript job type-checks and tests the capability-runtime prototype. These checks do not establish production deployment, live AI/provider conformance, runtime security certification, or full JSON Schema instance validation.
+GitHub Actions runs the documentation and TypeScript runtime checks on pushes, pull requests, and manual dispatch. These checks do not establish production deployment, live AI/provider conformance, runtime security certification, or full JSON Schema instance validation.
 
 ## Canonical identity
 

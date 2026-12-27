@@ -1,6 +1,6 @@
 {
   "name": "@robert-software-labs/capability-runtime",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
   "type": "module",
   "engines": {
@@ -8,7 +8,8 @@
   },
   "scripts": {
     "typecheck": "tsc --noEmit",
-    "test": "tsx --test tests/runtime/*.test.ts"
+    "test": "tsx --test tests/runtime/*.test.ts",
+    "demo": "tsx examples/local-capability.ts"
   },
   "devDependencies": {
     "@types/node": "22.10.5",

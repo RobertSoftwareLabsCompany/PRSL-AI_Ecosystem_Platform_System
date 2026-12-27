@@ -1,85 +1,85 @@
-# Capability Runtime Architecture
+# Local Capability Runtime Architecture
+
+- **Architecture:** PRSL-AI Platform Capability Architecture
+- **Runtime profile:** Local-only / offline-capable
+- **Implementation:** TypeScript prototype
+- **Status:** Executable prototype; production conformance pending
 
 ## Purpose
 
-This document maps the executable TypeScript prototype implementing the proposed AI-agnostic and provider-agnostic architecture. It is an implementation record, not institutional approval of the proposed standard and not a production-readiness claim.
+Provide a platform-owned, capability-first execution boundary for approved PRSL-AI platform capabilities. The runtime executes registered implementations in the local process. It has no cloud client, remote adapter, network transport, hosted dependency, or remote execution path.
 
-## Dependency direction
+This runtime is a shared platform foundation. It does not absorb the identity, personal state, memory, policy authority, or lifecycle of independent products such as iRiel AI or Agent PRSL-AI.
+
+## Runtime dependency direction
 
 ```text
-Domain / Application
-        |
-        v
-Capability Contract (system-owned)
-        |
-        v
-Capability Resolver + consuming-system authorization
-        |
-        v
-Replaceable Adapter Interface
-        |
-        +--> Deterministic implementation
-        +--> Non-AI implementation
-        +--> AI implementation
-        +--> Hybrid implementation
+Consuming system
+      |
+      v
+System-owned capability contract
+      |
+      v
+Consuming-system authorization
+      |
+      v
+Local Capability Resolver / in-process registry
+      |
+      v
+Local adapter interface
+      |
+      +--> Deterministic implementation
+      +--> Non-AI implementation
+      +--> Local AI implementation
+      +--> Local hybrid implementation
 ```
 
-Only the consuming system decides authorization, consent, purpose, data classification, network permission, and remote-processing permission. Adapter discovery and registration do not grant authority.
+Every adapter descriptor MUST declare `locality: "local"`. Remote and hybrid-network execution are not valid adapter modes. A hybrid implementation may combine local deterministic and local AI components, but it must remain entirely on-device or on the local host.
 
 ## Executable components
 
 | Component | Source | Responsibility |
 |---|---|---|
-| Capability contracts | `src/architecture/core/contracts.ts` | Typed capability identity, versions, inputs/outputs, execution profile, authorization context, adapter descriptors, and normalized failures |
-| Capability resolver | `src/architecture/core/resolver.ts` | Validates the invocation, enforces authorization and consent, negotiates declared features, filters implementations by privacy/network/locality constraints, and selects by system-defined priority |
-| Replaceable adapter interface | `CapabilityAdapter<TInput, TOutput>` in the Core contracts | Keeps implementation details behind a stable typed boundary |
-| Deterministic fake | `src/architecture/adapters/deterministic-text-summary.ts` | Provides a local, network-free implementation for reproducible tests |
-| Architecture boundary tests | `tests/runtime/architecture-boundaries.test.ts` | Rejects external imports and model/vendor/credential identifiers inside the Core source |
-| Resolver tests | `tests/runtime/resolver.test.ts` | Verifies offline selection, authorization denial, invalid inputs, version mismatch, remote-processing restrictions, cancellation, immutable registration snapshots, duplicate adapter rejection, and malformed descriptor rejection |
-| Adapter conformance tests | `tests/runtime/adapter-conformance.test.ts` | Exercises the shared capability contract suite against deterministic and AI-classified test implementations |
+| Capability contracts | `src/architecture/core/contracts.ts` | Typed capability identity, versions, input/output validation, execution profile, authorization context, local adapter descriptors, and normalized failures |
+| Local resolver and registry | `src/architecture/core/resolver.ts` | Snapshots definitions and adapters, rejects invalid/non-local descriptors, validates invocations, enforces authorization and consent, selects a compatible local implementation, and validates output |
+| Replaceable adapter port | `CapabilityAdapter<TInput, TOutput>` | Keeps local implementation details behind a stable typed boundary |
+| Deterministic local adapter | `src/architecture/adapters/deterministic-text-summary.ts` | Provides a reproducible local implementation with no network dependency |
+| Runtime boundary tests | `tests/runtime/architecture-boundaries.test.ts` | Rejects network imports and common network APIs in adapter source and external imports in Core/adapters |
+| Resolver tests | `tests/runtime/resolver.test.ts` | Verifies local execution, authorization denial, consent, invalid input/output, version mismatch, cancellation, immutable snapshots, duplicate IDs, malformed descriptors, and rejection of remote/hybrid descriptors |
+| Adapter conformance tests | `tests/runtime/adapter-conformance.test.ts` | Exercises the same contract for a local AI-classified test double; it does not claim a real model is integrated |
 
-## Resolution rules currently enforced
+The resolver owns an immutable in-memory registry snapshot for its lifetime. Registry discovery is descriptive only; it does not grant authorization. Registration is limited to adapters explicitly supplied by trusted local composition code. No dynamic module download or remote adapter discovery is supported.
 
-1. Capability ID and contract version must match exactly.
-2. Input must pass the capability-owned validator.
-3. The consuming system must authorize the operation and provide a non-empty purpose.
-4. Explicit consent is required when the capability definition requires it.
-5. Required modalities and boolean features must be declared by the adapter.
-6. Offline-only requests reject network-dependent or non-offline implementations.
-7. Network access requires explicit authorization.
-8. Remote or hybrid execution requires explicit remote-processing authorization.
-9. Restricted data is limited to local implementations.
-10. A cancelled invocation is rejected before execution and after an adapter returns.
-11. Output must satisfy the capability-owned validator.
-12. Adapter-specific exceptions are normalized to a stable internal failure.\n13. Capability definitions and adapter descriptors are validated and snapshotted at resolver construction; duplicate capability and adapter identifiers are rejected. Descriptor policy fields cannot be changed by mutating the caller-owned registration object after construction.
+## Local execution invariants
 
-No implicit retry, fallback, cross-provider disclosure, circuit breaker, or exactly-once guarantee is implemented.
+1. All registered adapters MUST declare local execution.
+2. Remote and hybrid-network adapter descriptors MUST be rejected at registration.
+3. Core contracts MUST NOT expose network permission or remote-processing permission fields.
+4. Capability execution MUST NOT call cloud APIs or external network services.
+5. Adapter source MUST NOT import network clients or invoke common network APIs.
+6. No cloud account, remote identity provider, hosted database, or internet connection is required to construct or execute the runtime.
+7. Authorization is evaluated by the consuming system before execution; discovery and registration never authorize invocation.
+8. Restricted data is processed only by the local implementation selected under the consuming system's policy.
+9. Input and output are validated against the capability-owned contract.
+10. Cancellation is cooperative and adapters must honor the supplied `AbortSignal`.
 
-## AI conformance scope
+## Run locally
 
-The AI adapter conformance test currently uses an AI-classified test double that implements the same system-owned port. This verifies that an AI-classified implementation can satisfy the adapter contract without adding model or vendor identifiers to the descriptor or Core. It does not prove that a real AI engine, model, SDK, hosted service, or provider conforms. A real adapter must run the same suite before being considered supported.
-
-## Run locally or in CI
-
-Requires Node.js 20 or newer:
+Requires Node.js 20 or newer. Dependencies are development-only and are installed from the repository lock/configuration; runtime execution does not require an internet connection after the development dependencies are present.
 
 ```bash
 npm install --ignore-scripts --no-audit --no-fund
 npm run typecheck
 npm test
+npm run demo
 ```
 
-The GitHub Actions workflow runs the TypeScript checks on the GitHub-hosted Node runtime and the documentation checks in the existing Python job.
+The demo executes `text.summarization` through the deterministic local adapter and prints a normalized result.
 
-## Explicit limitations
+## Security boundary and limitations
 
-- This is a repository-level prototype, not a production service or deployed runtime.
-- No production AI, cloud, database, or provider adapter is included.
-- Resolver priority is a simple system-owned ordering, not a quality/cost/latency optimizer.
-- No automatic fallback, retry policy, circuit breaker, persistent registry, credential retrieval, or secret storage is included.
-- Adapter cancellation is cooperative; adapters must honor the supplied AbortSignal.
-- The current boundary test scans Core source imports and selected prohibited identifiers; it is not a complete software composition analysis or semantic dependency scanner.
-- The AI conformance test uses a test double, not a live model or external service.
-- Full JSON Schema instance validation and production deployment security/privacy/accessibility assessment remain separate work.
+The source-level boundary tests prevent common accidental network dependencies; they are not a complete sandbox and cannot prove that arbitrary malicious JavaScript is unable to access operating-system networking. Only trusted, reviewed, locally packaged adapters may be registered. A deployment requiring a hard no-network guarantee MUST additionally enforce operating-system or process-level network denial. The runtime itself does not create that OS sandbox.
 
-The proposed standard and ADR remain Proposed until formally approved by the RSL architecture authority.
+This is an executable repository prototype, not a production service or a security certification. It does not include persistent cross-process registry storage, dynamic plugin installation, credential retrieval, automatic fallback, retries, circuit breakers, or a production local AI engine. No production AI adapter is included. The AI conformance test uses a local test double only.
+
+Production adoption requires approved contracts, full schema validation, real adapter conformance, platform-specific security/privacy/accessibility evidence, and validation in each target runtime.

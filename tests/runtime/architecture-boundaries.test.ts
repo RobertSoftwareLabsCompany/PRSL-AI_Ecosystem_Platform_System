@@ -4,6 +4,7 @@ import { join } from "node:path";
 import test from "node:test";
 
 const coreDirectory = new URL("../../src/architecture/core/", import.meta.url);
+const adapterDirectory = new URL("../../src/architecture/adapters/", import.meta.url);
 
 function sourceFiles(directory: string): string[] {
   return readdirSync(directory, { withFileTypes: true }).flatMap((entry) => {
@@ -36,6 +37,29 @@ test("Core contracts contain no model, vendor, SDK, or credential identifiers", 
   ];
   for (const pattern of forbidden) {
     assert.doesNotMatch(source, pattern, `Core contains a prohibited implementation detail: ${pattern}`);
+  }
+});
+
+test("adapter source does not import network clients or invoke network APIs", () => {
+  const forbidden = [
+    /\bfetch\s*\(/u,
+    /\bWebSocket\b/u,
+    /\bXMLHttpRequest\b/u,
+    /\bimport\s*\(/u,
+    /from\s+["'](?:node:)?(?:http|https|net|tls|dgram|dns|undici)(?:\/|["'])/u,
+  ];
+  for (const path of sourceFiles(adapterDirectory.pathname)) {
+    const source = readFileSync(path, "utf8");
+    for (const pattern of forbidden) {
+      assert.doesNotMatch(source, pattern, `Network-capable adapter dependency is prohibited: ${path} -> ${pattern}`);
+    }
+    const imports = source.matchAll(/(?:from\s+|import\s*)["']([^"']+)["']/gu);
+    for (const match of imports) {
+      assert.ok(
+        match[1]?.startsWith("."),
+        `Adapters may import only system-owned modules: ${path} -> ${match[1]}`,
+      );
+    }
   }
 });
 

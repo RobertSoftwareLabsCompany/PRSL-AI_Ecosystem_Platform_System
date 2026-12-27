@@ -22,10 +22,8 @@ const aiTestDescriptor: AdapterDescriptor = {
     structuredOutput: true,
     cancellation: true,
     toolInvocation: false,
-    offlineExecution: true,
   },
   priority: 5,
-  networkRequired: false,
   locality: "local",
   enabled: true,
 };
@@ -46,18 +44,16 @@ const request: CapabilityInvocation<TextSummaryInput> = {
   capabilityId: textSummaryDefinition.id,
   contractVersion: textSummaryDefinition.contractVersion,
   input: { text: "A normalized capability contract. A second sentence." },
-  profile: { offlineOnly: true },
+  profile: {},
   authorization: {
     decision: "allow",
     purpose: "adapter conformance test",
     consentGranted: true,
     dataClassification: "internal",
-    networkAllowed: false,
-    remoteProcessingAllowed: false,
   },
 };
 
-test("AI implementation conforms to the same system-owned capability contract", async () => {
+test("AI implementation conforms to the same system-owned local capability contract", async () => {
   await assertAdapterConformance(
     new DeterministicAiTestDouble(),
     textSummaryDefinition,
@@ -70,5 +66,5 @@ test("AI adapter descriptor does not expose model or vendor identity", () => {
   for (const forbidden of ["modelid", "modelname", "providerid", "apikey", "secretvalue"]) {
     if (descriptor.includes(forbidden)) throw new Error(`Descriptor leaks a prohibited field: ${forbidden}`);
   }
-  if (aiTestDescriptor.implementationKind !== "ai") throw new Error("Expected an AI implementation descriptor.");
+  if (aiTestDescriptor.locality !== "local") throw new Error("All implementations must execute locally.");
 });

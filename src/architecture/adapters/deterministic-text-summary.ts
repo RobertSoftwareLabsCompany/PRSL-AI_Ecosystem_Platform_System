@@ -38,10 +38,8 @@ export const deterministicSummaryDescriptor: AdapterDescriptor = {
     structuredOutput: true,
     cancellation: true,
     toolInvocation: false,
-    offlineExecution: true,
   },
   priority: 10,
-  networkRequired: false,
   locality: "local",
   enabled: true,
 };

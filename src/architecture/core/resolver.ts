@@ -13,14 +13,12 @@ type AnyDefinition = CapabilityDefinition<unknown, unknown>;
 type AnyAdapter = CapabilityAdapter<unknown, unknown>;
 
 const IMPLEMENTATION_KINDS = new Set<ImplementationKind>(["deterministic", "non-ai", "ai", "hybrid"]);
-const LOCALITIES = new Set(["local", "remote", "hybrid"]);
 const MODALITIES = new Set<Modality>(["text", "image", "audio", "video", "structured-data", "other"]);
 const BOOLEAN_FEATURES = [
   "streaming",
   "structuredOutput",
   "cancellation",
   "toolInvocation",
-  "offlineExecution",
 ] as const;
 
 function supportsFeatures(
@@ -75,9 +73,8 @@ function snapshotAdapter(adapter: AnyAdapter): AnyAdapter {
     new Set(descriptor.capabilityIds).size !== descriptor.capabilityIds.length ||
     typeof descriptor.contractVersion !== "string" || !descriptor.contractVersion.trim() ||
     !IMPLEMENTATION_KINDS.has(descriptor.implementationKind) ||
-    !LOCALITIES.has(descriptor.locality) ||
+    descriptor.locality !== "local" ||
     typeof descriptor.priority !== "number" || !Number.isFinite(descriptor.priority) ||
-    typeof descriptor.networkRequired !== "boolean" ||
     typeof descriptor.enabled !== "boolean" ||
     !descriptor.features ||
     !Array.isArray(descriptor.features.modalities) ||
@@ -85,7 +82,7 @@ function snapshotAdapter(adapter: AnyAdapter): AnyAdapter {
     new Set(descriptor.features.modalities).size !== descriptor.features.modalities.length ||
     BOOLEAN_FEATURES.some((feature) => typeof descriptor.features[feature] !== "boolean")
   ) {
-    throw new Error("Invalid adapter descriptor.");
+    throw new Error("Invalid local adapter descriptor.");
   }
 
   const features = Object.freeze({
@@ -94,11 +91,11 @@ function snapshotAdapter(adapter: AnyAdapter): AnyAdapter {
     structuredOutput: descriptor.features.structuredOutput,
     cancellation: descriptor.features.cancellation,
     toolInvocation: descriptor.features.toolInvocation,
-    offlineExecution: descriptor.features.offlineExecution,
   });
   const descriptorSnapshot = Object.freeze({
     ...descriptor,
     capabilityIds: Object.freeze([...descriptor.capabilityIds]),
+    locality: "local" as const,
     features,
   });
 
@@ -163,44 +160,25 @@ export class CapabilityResolver {
     const registered = this.adapters.filter((adapter) =>
       adapter.descriptor.capabilityIds.includes(definition.id),
     );
-    const compatible = registered.filter((adapter) => {
-      const descriptor = adapter.descriptor;
-      if (!descriptor.enabled || descriptor.contractVersion !== definition.contractVersion) return false;
-      if (!includesKind(invocation.profile.allowedImplementationKinds, descriptor.implementationKind)) return false;
-      if (!includesKind(authorization.allowedImplementationKinds, descriptor.implementationKind)) return false;
-      if (!supportsFeatures(descriptor.features, invocation.profile.requiredFeatures)) return false;
-      if (invocation.signal && !descriptor.features.cancellation) return false;
-      if (invocation.profile.offlineOnly && (descriptor.networkRequired || !descriptor.features.offlineExecution)) return false;
-      return true;
-    });
-
-    if (compatible.length === 0) {
-      if (registered.length === 0) {
-        throw new CapabilityError("implementation_unavailable", "No implementation is registered for this capability.");
-      }
-      throw new CapabilityError("feature_unsupported", "No registered implementation satisfies the capability contract.");
-    }
-
-    const candidates = compatible
+    const candidates = registered
       .filter((adapter) => {
         const descriptor = adapter.descriptor;
-        if (descriptor.networkRequired && !authorization.networkAllowed) return false;
-        if (descriptor.locality !== "local" && !authorization.remoteProcessingAllowed) return false;
-        if (authorization.dataClassification === "restricted" && descriptor.locality !== "local") return false;
+        if (!descriptor.enabled || descriptor.locality !== "local" ||
+            descriptor.contractVersion !== definition.contractVersion) return false;
+        if (!includesKind(invocation.profile.allowedImplementationKinds, descriptor.implementationKind)) return false;
+        if (!includesKind(authorization.allowedImplementationKinds, descriptor.implementationKind)) return false;
+        if (!supportsFeatures(descriptor.features, invocation.profile.requiredFeatures)) return false;
+        if (invocation.signal && !descriptor.features.cancellation) return false;
         return true;
       })
       .sort((left, right) => right.descriptor.priority - left.descriptor.priority);
 
     const adapter = candidates[0];
     if (!adapter) {
-      if (compatible.some((item) => item.descriptor.networkRequired) && !authorization.networkAllowed) {
-        throw new CapabilityError("network_not_authorized", "Network access was not authorized for this operation.");
+      if (registered.length === 0) {
+        throw new CapabilityError("implementation_unavailable", "No local implementation is registered for this capability.");
       }
-      if (compatible.some((item) => item.descriptor.locality !== "local") &&
-          (!authorization.remoteProcessingAllowed || authorization.dataClassification === "restricted")) {
-        throw new CapabilityError("remote_processing_not_authorized", "Remote processing is not authorized for this data and purpose.");
-      }
-      throw new CapabilityError("feature_unsupported", "No implementation satisfies the execution policy.");
+      throw new CapabilityError("feature_unsupported", "No local implementation satisfies the capability contract.");
     }
 
     if (invocation.signal?.aborted) {
@@ -220,7 +198,7 @@ export class CapabilityResolver {
       if (invocation.signal?.aborted) {
         throw new CapabilityError("execution_cancelled", "The operation was cancelled.");
       }
-      throw new CapabilityError("execution_failed", "The selected implementation failed.");
+      throw new CapabilityError("execution_failed", "The selected local implementation failed.");
     }
 
     if (invocation.signal?.aborted) {

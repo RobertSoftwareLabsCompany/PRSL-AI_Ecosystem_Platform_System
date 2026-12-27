@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import {
+  AdapterDescriptor,
   CapabilityError,
   CapabilityInvocation,
 } from "../../src/architecture/core/contracts.js";
@@ -16,8 +17,6 @@ const allowed = {
   purpose: "summarize user-provided text",
   consentGranted: true,
   dataClassification: "internal" as const,
-  networkAllowed: false,
-  remoteProcessingAllowed: false,
 };
 
 function invocation(overrides: Partial<CapabilityInvocation<TextSummaryInput>> = {}): CapabilityInvocation<TextSummaryInput> {
@@ -26,13 +25,13 @@ function invocation(overrides: Partial<CapabilityInvocation<TextSummaryInput>> =
     capabilityId: textSummaryDefinition.id,
     contractVersion: textSummaryDefinition.contractVersion,
     input: { text: "First sentence. Second sentence." },
-    profile: { offlineOnly: true, allowedImplementationKinds: ["deterministic"] },
+    profile: { allowedImplementationKinds: ["deterministic"] },
     authorization: allowed,
     ...overrides,
   };
 }
 
-test("resolver executes a deterministic adapter without network access", async () => {
+test("resolver executes a deterministic local adapter without network access", async () => {
   const resolver = new CapabilityResolver([textSummaryDefinition], [new DeterministicTextSummaryAdapter()]);
   const result = await resolver.execute(invocation());
   assert.deepEqual(result.output, { summary: "First sentence." });
@@ -61,22 +60,23 @@ test("resolver rejects invalid input and unsupported contract versions", async (
   );
 });
 
-test("resolver does not select remote adapters without explicit remote authorization", async () => {
+test("resolver rejects remote and hybrid adapter descriptors at registration", () => {
   const localAdapter = new DeterministicTextSummaryAdapter();
-  const remoteAdapter = {
-    descriptor: {
+  for (const locality of ["remote", "hybrid"]) {
+    const invalidDescriptor = {
       ...localAdapter.descriptor,
-      adapterId: "test.remote.summary",
-      implementationKind: "ai" as const,
-      locality: "remote" as const,
-      networkRequired: true,
-      priority: 100,
-    },
-    async execute() { return { summary: "remote" }; },
-  };
-  const resolver = new CapabilityResolver([textSummaryDefinition], [remoteAdapter, localAdapter]);
-  const result = await resolver.execute(invocation());
-  assert.equal(result.metadata.adapterId, localAdapter.descriptor.adapterId);
+      adapterId: `test.${locality}.summary`,
+      locality,
+    } as unknown as AdapterDescriptor;
+    const invalidAdapter = {
+      descriptor: invalidDescriptor,
+      execute: localAdapter.execute.bind(localAdapter),
+    };
+    assert.throws(
+      () => new CapabilityResolver([textSummaryDefinition], [invalidAdapter]),
+      /Invalid local adapter descriptor/u,
+    );
+  }
 });
 
 test("resolver rejects consent-required capabilities without explicit consent", async () => {
@@ -85,29 +85,6 @@ test("resolver rejects consent-required capabilities without explicit consent", 
   await assert.rejects(
     resolver.execute(invocation({ authorization: { ...allowed, consentGranted: false } })),
     (error: unknown) => error instanceof CapabilityError && error.code === "consent_required",
-  );
-});
-
-test("resolver returns normalized network and remote-processing policy failures", async () => {
-  const localAdapter = new DeterministicTextSummaryAdapter();
-  const remoteAdapter = {
-    descriptor: {
-      ...localAdapter.descriptor,
-      adapterId: "test.remote.only",
-      implementationKind: "ai" as const,
-      locality: "remote" as const,
-      networkRequired: true,
-    },
-    async execute() { return { summary: "remote" }; },
-  };
-  const resolver = new CapabilityResolver([textSummaryDefinition], [remoteAdapter]);
-  await assert.rejects(
-    resolver.execute(invocation({ profile: { offlineOnly: false } })),
-    (error: unknown) => error instanceof CapabilityError && error.code === "network_not_authorized",
-  );
-  await assert.rejects(
-    resolver.execute(invocation({ profile: { offlineOnly: false }, authorization: { ...allowed, networkAllowed: true } })),
-    (error: unknown) => error instanceof CapabilityError && error.code === "remote_processing_not_authorized",
   );
 });
 
@@ -135,7 +112,7 @@ test("resolver normalizes adapter exceptions without exposing raw details", asyn
     resolver.execute(invocation()),
     (error: unknown) => error instanceof CapabilityError &&
       error.code === "execution_failed" &&
-      error.message === "The selected implementation failed." &&
+      error.message === "The selected local implementation failed." &&
       !("cause" in error),
   );
 });
@@ -161,7 +138,6 @@ test("resolver snapshots adapter policy metadata at registration", async () => {
 
   Object.assign(mutableDescriptor, {
     locality: "remote",
-    networkRequired: true,
     enabled: false,
     priority: 1000,
   });
@@ -186,6 +162,6 @@ test("resolver rejects malformed adapter descriptors at registration", () => {
   };
   assert.throws(
     () => new CapabilityResolver([textSummaryDefinition], [malformed]),
-    /Invalid adapter descriptor/u,
+    /Invalid local adapter descriptor/u,
   );
 });
