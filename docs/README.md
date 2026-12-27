@@ -10,7 +10,7 @@ This directory contains the architectural, governance, standards, integration, s
 | Architecture | Ecosystem structure, responsibilities, and system boundaries | [Ecosystem Architecture](architecture/ecosystem-architecture.md) |
 | Architecture | Platform ownership and product independence | [Platform Boundaries](architecture/platform-boundaries.md) |
 | Architecture | Dependency direction and ownership rules | [Dependency Rules](architecture/dependency-rules.md) |
-| Architecture | Local-only executable capability contracts, resolution, adapters, and conformance | [Local Capability Runtime Architecture](architecture/capability-runtime.md) |
+| Architecture | RPCA: local-only executable capability contracts, resolution, adapters, and conformance | [RPCA / Local Capability Runtime Architecture](architecture/capability-runtime.md) |
 | Architecture | Platform responsibilities and component status | [Component Catalog](architecture/component-catalog.md) |
 | Governance | Constitutional invariants and human-centered requirements | [Constitutional Principles](governance/constitutional-principles.md) |
 | Governance | Decision and implementation status | [Decision Status](governance/decision-status.md) |

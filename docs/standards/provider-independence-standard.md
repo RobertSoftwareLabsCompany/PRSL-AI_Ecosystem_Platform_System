@@ -29,6 +29,8 @@ The core owns capability meaning, policy, orchestration, state, memory, identity
 
 This standard supports the constitutional invariant **Accessibility and Inclusion with Privacy by Default** and the principle **Human First. Privacy By Default. Technology Adapters.**
 
+Within the PRSL-AI Ecosystem Platform, the RSL Platform Capability Architecture (RPCA) is the platform-level architecture implementing this local-only profile.
+
 This document is Proposed. Its requirements are not institutionally normative until explicitly approved.
 
 ## 2. Scope and boundaries

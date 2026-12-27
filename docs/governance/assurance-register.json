@@ -73,7 +73,7 @@
     },
     {
       "id": "G-10",
-      "title": "AI-agnostic, provider-agnostic local capability runtime",
+      "title": "RSL Platform Capability Architecture (RPCA) — local capability runtime",
       "status": "local_only_runtime_implementation_pending_ci_validation_production_conformance_pending",
       "evidence": [
         "docs/standards/provider-independence-standard.md",

@@ -1,4 +1,4 @@
-# ADR-0001: AI-Agnostic, Provider-Agnostic, Local-First Architecture
+# ADR-0001: RPCA Local-First Capability Architecture
 
 - **Status:** Proposed
 - **Date:** 2026-12-25
@@ -9,7 +9,7 @@
 
 Provider independence alone is insufficient. A system may avoid vendor lock-in and still become dependent on a specific model, model family, AI technique, inference engine, or proprietary AI runtime.
 
-Robert Software Labs requires AI-agnostic and provider-agnostic architecture with local execution. System capabilities, domain contracts, identity, policy, memory, continuity, and lifecycle must remain independent of the intelligence implementation and platform resource that supplies it. Cloud execution, remote processing, network-backed adapters, hosted services, and external service dependencies are excluded.
+Robert Software Labs requires AI-agnostic and provider-agnostic architecture with local execution. The RSL Platform Capability Architecture (RPCA) is the platform-level architecture implementing this decision. System capabilities, domain contracts, identity, policy, memory, continuity, and lifecycle must remain independent of the intelligence implementation and platform resource that supplies it. Cloud execution, remote processing, network-backed adapters, hosted services, and external service dependencies are excluded.
 
 ## Options considered
 

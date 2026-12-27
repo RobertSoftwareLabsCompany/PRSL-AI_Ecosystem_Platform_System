@@ -14,7 +14,7 @@ class AIAndProviderIndependenceArtifactTests(unittest.TestCase):
     def test_standard_defines_local_ai_and_provider_independence(self):
         content = STANDARD.read_text(encoding="utf-8")
         required_phrases = (
-            "AI-Agnostic", "Provider-Agnostic", "Local-First", "Capability-first design",
+            "AI-Agnostic", "Provider-Agnostic", "Local-First", "RSL Platform Capability Architecture (RPCA)", "Capability-first design",
             "model family", "deterministic", "non-AI",
             "Accessibility and Inclusion with Privacy by Default",
             "Human First. Privacy By Default. Technology Adapters.",
@@ -89,6 +89,7 @@ class AIAndProviderIndependenceArtifactTests(unittest.TestCase):
 
     def test_adr_records_local_ai_and_provider_independence(self):
         content = ADR.read_text(encoding="utf-8")
+        self.assertIn("RSL Platform Capability Architecture (RPCA)", content)
         self.assertIn("AI-Agnostic", content)
         self.assertIn("Provider-Agnostic", content)
         self.assertIn("model lock-in", content)

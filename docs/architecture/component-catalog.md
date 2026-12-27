@@ -11,7 +11,7 @@ A catalog entry is not proof that a corresponding software module, service, or r
 | Area | Intended responsibility | Status in this repository |
 |---|---|---|
 | Platform Core | Shared platform-level contracts, lifecycle boundaries, and foundational coordination | Architectural responsibility documented; implementation not verified |
-| Platform Capability Architecture | Local-only capability contracts, in-process registry, authorization-aware resolution, and replaceable local adapters | TypeScript prototype implemented; CI validation pending |
+| RSL Platform Capability Architecture (RPCA) | Local-only capability contracts, in-process registry, authorization-aware resolution, and replaceable local adapters | TypeScript prototype implemented; CI validation pending |
 | Modular infrastructure | Reusable platform infrastructure with explicit interfaces | Architectural responsibility documented; implementation not verified |
 | Platform orchestration | Coordination of platform-owned operations across platform components | Scope requires detailed specification; implementation not verified |
 | Integration contracts | Rules for authorized communication between independent systems | Principles documented; executable contract format not verified |

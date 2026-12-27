@@ -1,6 +1,7 @@
 # Local Capability Runtime Architecture
 
-- **Architecture:** PRSL-AI Platform Capability Architecture
+- **Architecture:** RSL Platform Capability Architecture (RPCA)
+- **Platform placement:** PRSL-AI Ecosystem Platform
 - **Runtime profile:** Local-only / offline-capable
 - **Implementation:** TypeScript prototype
 - **Status:** Executable prototype; production conformance pending

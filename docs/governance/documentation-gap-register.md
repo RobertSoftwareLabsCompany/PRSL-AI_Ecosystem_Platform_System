@@ -71,7 +71,7 @@ It does not claim that software components, runtime security controls, legal rig
 - **Closure evidence:** Signed/recorded rights-holder confirmation, approved license and contributor terms, verified trademark/legal details, completed third-party inventory, and approval record.
 - **Do not do:** Claim enforceability, ownership, registration, or license compatibility without evidence.
 
-### G-10 — AI-agnostic, provider-agnostic local capability runtime
+### G-10 — RSL Platform Capability Architecture (RPCA) — local capability runtime
 
 - **Priority:** Critical
 - **Status:** Local-only runtime implementation pending CI validation; production conformance pending
