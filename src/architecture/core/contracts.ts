@@ -8,7 +8,6 @@ export interface CapabilityFeatures {
   readonly structuredOutput: boolean;
   readonly cancellation: boolean;
   readonly toolInvocation: boolean;
-  readonly offlineExecution: boolean;
 }
 
 export interface CapabilityDefinition<TInput, TOutput> {
@@ -21,7 +20,6 @@ export interface CapabilityDefinition<TInput, TOutput> {
 
 export interface ExecutionProfile {
   readonly requiredFeatures?: Partial<CapabilityFeatures>;
-  readonly offlineOnly?: boolean;
   readonly allowedImplementationKinds?: readonly ImplementationKind[];
 }
 
@@ -30,8 +28,6 @@ export interface AuthorizationContext {
   readonly purpose: string;
   readonly consentGranted: boolean;
   readonly dataClassification: DataClassification;
-  readonly networkAllowed: boolean;
-  readonly remoteProcessingAllowed: boolean;
   readonly allowedImplementationKinds?: readonly ImplementationKind[];
 }
 
@@ -46,14 +42,14 @@ export interface CapabilityInvocation<TInput> {
 }
 
 export interface AdapterDescriptor {
+  readonly schemaVersion: "1.2.0";
   readonly adapterId: string;
   readonly capabilityIds: readonly string[];
   readonly contractVersion: string;
   readonly implementationKind: ImplementationKind;
   readonly features: CapabilityFeatures;
   readonly priority: number;
-  readonly networkRequired: boolean;
-  readonly locality: "local" | "remote" | "hybrid";
+  readonly locality: "local";
   readonly enabled: boolean;
 }
 
@@ -84,8 +80,6 @@ export type CapabilityFailureCode =
   | "implementation_unavailable"
   | "capability_unsupported"
   | "feature_unsupported"
-  | "network_not_authorized"
-  | "remote_processing_not_authorized"
   | "execution_cancelled"
   | "execution_failed";
 

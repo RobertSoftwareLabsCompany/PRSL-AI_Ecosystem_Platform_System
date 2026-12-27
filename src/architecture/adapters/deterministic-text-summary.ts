@@ -28,6 +28,7 @@ export const textSummaryDefinition = {
 } as const;
 
 export const deterministicSummaryDescriptor: AdapterDescriptor = {
+  schemaVersion: "1.2.0",
   adapterId: "rsl.deterministic.text-summary",
   capabilityIds: [textSummaryDefinition.id],
   contractVersion: textSummaryDefinition.contractVersion,
@@ -38,10 +39,8 @@ export const deterministicSummaryDescriptor: AdapterDescriptor = {
     structuredOutput: true,
     cancellation: true,
     toolInvocation: false,
-    offlineExecution: true,
   },
   priority: 10,
-  networkRequired: false,
   locality: "local",
   enabled: true,
 };

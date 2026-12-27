@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "repository": "RobertSoftwareLabsCompany/PRSL-AI_Ecosytem_Platform_System",
+  "repository": "RobertSoftwareLabsCompany/PRSL-AI_Ecosystem_Platform_System",
   "records": [
     {
       "id": "G-01",
@@ -73,8 +73,8 @@
     },
     {
       "id": "G-10",
-      "title": "AI and provider independence conformance",
-      "status": "runtime_prototype_validated_production_conformance_pending",
+      "title": "RSL Platform Capability Architecture (RPCA) — local capability runtime",
+      "status": "local_only_runtime_implementation_pending_ci_validation_production_conformance_pending",
       "evidence": [
         "docs/standards/provider-independence-standard.md",
         "docs/standards/provider-adapter-contract.schema.json",
@@ -87,16 +87,18 @@
         "tests/runtime/adapter-conformance.test.ts",
         "tests/test_provider_independence.py",
         "package.json",
-        ".github/workflows/docs-validation.yml"
+        ".github/workflows/docs-validation.yml",
+        "docs/architecture/capability-runtime.md",
+        "examples/local-capability.ts"
       ],
       "external_approvals": [
-        "Approve the AI-agnostic and provider-agnostic architecture standard and ADR",
+        "Approve the AI-agnostic, provider-agnostic, local-first architecture standard and ADR",
         "Designate the standards steward and exception authority"
       ],
       "not_claimed": [
         "Production-ready resolver or production orchestration runtime",
-        "Deployed AI or provider integrations",
-        "Live replacement across independent production AI implementations or providers",
+        "Production local AI engine or model integration",
+        "OS-level network sandbox or proof against malicious adapter code",
         "Full JSON Schema instance validation",
         "Production security, privacy, and accessibility certification"
       ]

@@ -12,7 +12,9 @@ export async function assertAdapterConformance<TInput, TOutput>(
 ): Promise<void> {
   assert.ok(adapter.descriptor.adapterId.length > 0);
   assert.ok(adapter.descriptor.capabilityIds.includes(definition.id));
+  assert.equal(adapter.descriptor.schemaVersion, "1.2.0");
   assert.equal(adapter.descriptor.contractVersion, definition.contractVersion);
+  assert.equal(adapter.descriptor.locality, "local");
   assert.ok(adapter.descriptor.enabled);
   assert.ok(Number.isFinite(adapter.descriptor.priority));
   assert.equal(definition.validateInput(invocation.input), true);
