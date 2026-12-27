@@ -49,3 +49,11 @@ These are specification work items, not claims that the corresponding registry f
 No domain entries are declared normative by this document. Existing names in ecosystem documentation are architectural entities, not automatically validated registry records.
 
 A registry entry must be published only after its identifier, owner, scope, lifecycle, and status have been reviewed and approved.
+
+## 7. Transversal components are not domain records
+
+iShortcuts is a transversal ecosystem component for messaging, workflow automation, and capability discovery. It is not a new canonical domain, does not create a new Presence category, and must not be inserted into the Domain Registry merely because it has its own component registry.
+
+The iShortcuts component registry and the Domain Registry serve different purposes. A component registry tracks implementation elements and maturity; the Domain Registry describes bounded areas of responsibility and ownership.
+
+Internal architectural traceability baseline: v.RSL_iAMR1. This does not change the Proposed status of the Domain Registry schema or authorize unapproved domain records.
