@@ -1,7 +1,6 @@
 # Accessibility and Inclusion Conformance
 
 - Status: Proposed
-- Version: 0.1.0
 - Proposed web baseline: WCAG 2.2 Level AA
 - Approval: Pending architecture authority and product-scope review
 
