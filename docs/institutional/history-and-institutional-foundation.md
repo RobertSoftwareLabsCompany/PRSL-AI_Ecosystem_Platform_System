@@ -1,7 +1,6 @@
 # PRSL-AI Ecosystem — The History and Institutional Foundation
 
 **Document ID:** 00  
-**Version:** v6.00.0.4  
 **Document class:** Public Institutional and Historical Foundation  
 **Institution:** Robert Software Labs, Inc.  
 **Status:** Public Reference  
