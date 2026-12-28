@@ -5,7 +5,7 @@ feature and never part of Generative Experience. iAccessibility is the one
 session where the person adjusts how iRiel AI presents itself to them.
 Accessible without an account, without permission, from the first touch.
 
-## One session, five groups
+## One session, eight groups
 
 ### Voice
 - iRiel AI voice 1–4 selector with preview
@@ -25,6 +25,21 @@ Accessible without an account, without permission, from the first touch.
 - 17 languages with linguistic variations
 - Region/culture defined by the user, never tracked
   (iRiel AI Recognizes Cultures)
+
+### Vibration
+- Vibration patterns per meaning: confirmation, attention, emergency
+- Intensity adjustable; silent presence for those who need it
+- Tactile language when sound and vision are not available
+
+### Sound
+- Sound cues per meaning, volume independent of voice
+- Silence as a choice; never sound without the person's setting
+- Audio description of presence state changes
+
+### Motion
+- Orb float intensity, transitions, reduced motion honoured everywhere
+- Motion as expression, never as noise; calm by default
+- No pulsing that breaks continuity
 
 ### Emergency
 - Direct link to iHealth: how the person asks for help, how iRiel AI

@@ -62,7 +62,7 @@ may show only the necessary emergency card to rescuers or doctors.
 
 ### iAccessibility
 Design first, calmly (Robert Araújo, 2026-12-28): one session for voice,
-vision, interaction, culture/language and emergency, unifying what is
+vision, interaction, vibration, sound, motion, culture/language and emergency, unifying what is
 scattered in iPreferences/iLanguages without duplicating functions.
 See docs/iaccessibility-design.md.
 - [x] Design document, mirrored in all repositories
