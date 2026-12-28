@@ -1,7 +1,6 @@
 # Domain Registry Specification
 
 - Status: Proposed
-- Version: 0.1.0
 - Approval: Pending architecture authority review
 - Schema: domain-registry.schema.json
 
