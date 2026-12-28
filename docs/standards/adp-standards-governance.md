@@ -3,7 +3,6 @@
 - **Record:** ADP-GOV-001
 - **Status:** Proposed — requires confirmation by the RSL architecture authority
 - **Scope:** ADP standards governance within the PRSL-AI Ecosystem Platform
-- **Version:** 1.0.0
 - **Canonical label:** ADP Standards
 - **Expansion of ADP:** Not established by verified source material; intentionally unspecified
 
