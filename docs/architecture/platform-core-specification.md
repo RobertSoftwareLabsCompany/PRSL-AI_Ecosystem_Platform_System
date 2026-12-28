@@ -1,7 +1,6 @@
 # Platform Core Specification
 
 - Status: Proposed
-- Version: 0.1.0
 - Scope: PRSL-AI Ecosystem Platform only
 - Approval: Pending RSL architecture authority review
 
