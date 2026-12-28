@@ -72,11 +72,11 @@ See docs/iaccessibility-design.md.
 ### iMemory
 - [x] Auto-generated draft, editable, saved only when the person orders
 - [ ] Context iMemory as one clear choice, no global privacy toggle
-- [ ] Memory used only with permission, purpose-bound
+- [x] Memory used only with permission, purpose-bound
 
 ### iHistory
 - [x] Search, rounded cards, select/delete selected or all
-- [ ] "What did we talk about yesterday?" answered from history search
+- [x] "What did we talk about yesterday?" answered from history search
 
 ### iProfile / Identity
 - [x] Address inside Personal Identity Evolution & Continuity card
