@@ -30,13 +30,13 @@ This example is not a real approved registry entry.
 
 ~~~json
 {
-  "schemaVersion": "0.1.0",
+  "schemaVersion": "<schema-version>",
   "domainId": "example.platform.catalog",
   "name": "Example Platform Catalog",
   "description": "Illustrative domain record.",
   "owner": "example.authority",
   "lifecycle": "proposed",
-  "version": "0.1.0",
+  "version": "<domain-version>",
   "responsibilities": ["Maintain illustrative catalog metadata."],
   "nonGoals": ["Granting access to capabilities."],
   "dependencies": [],
