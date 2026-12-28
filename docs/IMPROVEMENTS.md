@@ -24,6 +24,7 @@ No suggested questions. Privacy by Default. Voice is Accessibility.
 ## Improvements by session
 
 ### Conversation
+- [x] Seven dynamic Skill exemplars: choose, remind, guide, describe, read, accompany, move
 - [x] Greeting and self-knowledge in Presence Mode, no permission needed
 - [x] Live audio (listening → thinking → speaking), hands-free
 - [x] Composer + opens only Photos / Videos / Camera / Files
@@ -34,12 +35,12 @@ No suggested questions. Privacy by Default. Voice is Accessibility.
 - [x] Three layers with context
 - [x] "Remind me to…" / "add a task…" creates in the right layer
 - [x] "What is next?" answers from context: overdue, due soon, moment
-- [ ] Related records from other iApps shown by relation, not by folder
+- [x] Related records from other iApps shown by relation, not by folder
 
 ### iCalendar
 - [x] Mini calendar in iSpace, today highlighted
 - [x] "Dentist tomorrow at 3" creates the event with schema date/time
-- [ ] Conflict awareness: same-day records related across iApps
+- [x] Conflict awareness: same-day records related across iApps
 
 ### iAlarms
 - [x] Stopwatch / Countdown / Alarms
