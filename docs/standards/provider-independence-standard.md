@@ -3,8 +3,6 @@
 - **Record:** RSL-STD-AI-PI-001
 - **Status:** Proposed — requires approval by the RSL architecture authority
 - **Document class:** Standard
-- **Version:** 1.2.0
-- **Supersedes:** RSL-STD-AI-PI-001 version 1.1.0 (proposal)
 - **Scope:** Robert Software Labs systems and products that explicitly adopt this standard, including the PRSL-AI Ecosystem Platform
 - **Effective date:** Pending approval
 - **Approval reference:** None — proposal only
