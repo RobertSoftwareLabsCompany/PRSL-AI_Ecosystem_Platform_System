@@ -1,0 +1,97 @@
+# iRiel AI Improvements — session by session
+
+Canonical improvement list, reflected in every repository:
+iRiel AI product/runtime, PRSL-AI Ecosystem Platform, the public
+architecture repository, and the i.F.M Brain/Nucleus
+(I.f.M_components_artifacts_and_machine-learning).
+
+Rule (Robert Araújo, 2026-12-28): every update is reflected in all
+repositories, so performance can be tracked and no gaps stay pending.
+Planned capabilities are engineering commitments: our duty is to make
+them real, not to document them as unimplemented.
+
+## How each session becomes intelligent
+
+Person speaks naturally → Intent recognized → Schema organizes entities →
+Context (moment, language/culture chosen by the person, existing records)
+→ iShortcuts carries the capability to the right iApp → Maestro Resonance
+orchestrates → Policy/Authorization when it touches the person →
+Traceable result in conversation.
+
+Recognition is never authorization. Execution always needs the person.
+No suggested questions. Privacy by Default. Voice is Accessibility.
+
+## Improvements by session
+
+### Conversation
+- [x] Greeting and self-knowledge in Presence Mode, no permission needed
+- [x] Live audio (listening → thinking → speaking), hands-free
+- [x] Composer + opens only Photos / Videos / Camera / Files
+- [ ] Every iApp capability reachable by natural language in conversation
+- [ ] Multi-intent in one sentence, executed in order with authorization
+
+### iNext (Tasks / Notes / Next)
+- [x] Three layers with context
+- [ ] "Remind me to…" / "add a task…" creates in the right layer
+- [ ] "What is next?" answers from context: overdue, due soon, moment
+- [ ] Related records from other iApps shown by relation, not by folder
+
+### iCalendar
+- [x] Mini calendar in iSpace, today highlighted
+- [ ] "Dentist tomorrow at 3" creates the event with schema date/time
+- [ ] Conflict awareness: same-day records related across iApps
+
+### iAlarms
+- [x] Stopwatch / Countdown / Alarms
+- [ ] "Wake me at 7" / "timer 10 minutes" by voice and text
+- [ ] Due alarms reconcile into notifications, never claimed as OS alarms
+
+### iMemory
+- [x] Auto-generated draft, editable, saved only when the person orders
+- [ ] Context iMemory as one clear choice, no global privacy toggle
+- [ ] Memory used only with permission, purpose-bound
+
+### iHistory
+- [x] Search, rounded cards, select/delete selected or all
+- [ ] "What did we talk about yesterday?" answered from history search
+
+### iProfile / Identity
+- [x] Address inside Personal Identity Evolution & Continuity card
+- [x] Avatar is a photo from device photos
+- [ ] Create Account / Sign in Account end-to-end: Face ID/Touch ID,
+      2FA, recovery codes, same identity on another device
+
+### iConnections
+- [x] External agents as optional plugins, icon tiles, Disabled by default
+- [ ] Own-login connection per agent, 2FA prerequisite enforced
+- [ ] Per-execution consent, attributed answers and failures, revoke
+
+### iPrivacy / iSecurity
+- [x] iPrivacy: three clear choices, no Privacy Mode anywhere
+- [ ] Review Context iMemory wiring; privacy is nature, never a mode
+- [ ] iSecurity session review with Robert
+
+### iPreferences / iLanguages
+- [x] iRiel AI voice 1–4 selector with preview
+- [ ] Voice/culture selector: region defined by the user, never tracked
+- [ ] Canonical synthesized voice replacing the system-voice adapter
+
+### iStorage / iMedia / iFiles / iCollections
+- [x] Manage iStorage strip; updates never touch iStorage
+- [ ] English display iMedia (Portuguese iMídias), internal ID stable
+- [ ] Attachments from conversation land in the right collection
+
+### Generative Experience
+- [x] Canonical About text; honest Disabled/Enabled toggle in iSpace
+- [ ] Choose iRiel Foundation Models Generative Experience package later
+- [ ] NLU separates Generative Experience intent from Presence Mode
+
+### SoftwareUpdates
+- [x] First real signed package traversed on Robert's iPhone
+- [ ] Persistent quarantine in separate system area, rollback proof
+- [ ] Private signing key custody transfer to Robert's vault
+
+### Cross-repository rhythm
+- [x] Contextual iApps reflected in product, platform, public repo
+- [ ] This Improvements list reflected in all repositories, incl. i.F.M
+- [ ] Each completed item checked here and mirrored everywhere
