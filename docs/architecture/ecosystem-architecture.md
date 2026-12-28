@@ -139,4 +139,4 @@ Capability discovery is not authorization. iShortcuts may discover and describe 
 
 For iRiel AI, the Core System remains on-device. No Cloud Core, Cloud Identity, Cloud Memory, or Cloud Continuity is introduced, and no remote fallback may silently execute Core responsibilities. Any separately authorized adapter operation must remain bounded, explicit, and replaceable.
 
-Internal traceability baseline: v.RSL_iAMR1. This identifier does not replace public architecture release identifiers, vAFRSLI1, domain IDs, or component and contract versions.
+Internal architectural identification: v.RSL_iAMR1. This is an internal repository traceability identifier, not a user-facing Platform version. It remains distinct from the historical Architectural Foundation identifier vAFRSLI1, domain IDs, and component and contract versions.
