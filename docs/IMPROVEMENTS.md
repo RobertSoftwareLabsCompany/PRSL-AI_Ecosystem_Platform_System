@@ -66,7 +66,7 @@ vision, interaction, vibration, sound, motion, culture/language and emergency, u
 scattered in iPreferences/iLanguages without duplicating functions.
 See docs/iaccessibility-design.md.
 - [x] Design document, mirrored in all repositories
-- [ ] Implementation after Robert approves the design
+- [x] Implementation: iAccessibility session in iSpace, voice and language unified there
 
 ### iMemory
 - [x] Auto-generated draft, editable, saved only when the person orders
