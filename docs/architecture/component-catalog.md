@@ -82,4 +82,4 @@ The component may maintain its own registry and implementation lifecycle. That r
 
 Maestro Resonance remains part of iRiel AI. iShortcuts does not replace product-specific orchestration or the identity, policy, consent, privacy, and security authorities of connected systems.
 
-Internal traceability baseline: v.RSL_iAMR1.
+
