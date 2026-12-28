@@ -28,7 +28,7 @@ No suggested questions. Privacy by Default. Voice is Accessibility.
 - [x] Live audio (listening → thinking → speaking), hands-free
 - [x] Composer + opens only Photos / Videos / Camera / Files
 - [x] Every iApp capability reachable by natural language in conversation
-- [ ] Multi-intent in one sentence, executed in order with authorization
+- [x] Multi-intent in one sentence, executed in order with authorization
 
 ### iNext (Tasks / Notes / Next)
 - [x] Three layers with context
