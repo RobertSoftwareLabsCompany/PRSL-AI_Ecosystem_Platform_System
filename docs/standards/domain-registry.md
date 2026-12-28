@@ -56,4 +56,4 @@ iShortcuts is a transversal ecosystem component for messaging, workflow automati
 
 The iShortcuts component registry and the Domain Registry serve different purposes. A component registry tracks implementation elements and maturity; the Domain Registry describes bounded areas of responsibility and ownership.
 
-Internal architectural traceability baseline: v.RSL_iAMR1. This does not change the Proposed status of the Domain Registry schema or authorize unapproved domain records.
+This does not change the Proposed status of the Domain Registry schema or authorize unapproved domain records.
