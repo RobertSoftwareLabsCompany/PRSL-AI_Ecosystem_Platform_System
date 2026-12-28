@@ -60,6 +60,14 @@ may show only the necessary emergency card to rescuers or doctors.
       emergency contact. Perception is never surveillance; native device
       sensors are required for locked-device detection.
 
+### iAccessibility
+Design first, calmly (Robert Araújo, 2026-12-28): one session for voice,
+vision, interaction, culture/language and emergency, unifying what is
+scattered in iPreferences/iLanguages without duplicating functions.
+See docs/iaccessibility-design.md.
+- [x] Design document, mirrored in all repositories
+- [ ] Implementation after Robert approves the design
+
 ### iMemory
 - [x] Auto-generated draft, editable, saved only when the person orders
 - [ ] Context iMemory as one clear choice, no global privacy toggle
