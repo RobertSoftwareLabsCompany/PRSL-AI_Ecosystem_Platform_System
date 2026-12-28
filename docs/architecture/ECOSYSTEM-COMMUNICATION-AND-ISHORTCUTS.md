@@ -1,7 +1,6 @@
 # Ecosystem Communication and iShortcuts Architecture
 
 **Organization:** Robert Software Labs  
-**Internal architectural baseline:** v.RSL_iAMR1  
 **Public foundation reference:** vAFRSLI1  
 **Status:** Active internal architectural direction  
 **Scope:** PRSL-AI Ecosystem and integrated systems
@@ -85,7 +84,7 @@ The combined traceability composition is **250 catalogued entries** (238 + 12). 
 
 ## 8. Governance and unresolved decisions
 
-The internal architectural identification for this repository is v.RSL_iAMR1. It is an internal traceability reference, not a user-facing Platform version. It remains distinct from the historical Architectural Foundation identifier vAFRSLI1.
+The historical Architectural Foundation identifier vAFRSLI1 remains a separate institutional reference.
 
 Governance decisions D-01 through D-07 remain **open**. This document does not decide, close, or reinterpret them. Their authoritative descriptions and owners must remain in the governance decision register.
 
@@ -104,6 +103,6 @@ A conforming integration must demonstrate:
 7. No all-to-all coupling or mandatory unrelated-system dependency.
 8. No silent remote fallback for iRiel Core responsibilities.
 9. Accessibility, inclusion, privacy, and security requirements enforced by the owning systems.
-10. Traceable evidence against v.RSL_iAMR1.
+10. Traceable evidence against the approved internal architecture baseline.
 
 A registry entry or documentation statement alone is not implementation evidence.
