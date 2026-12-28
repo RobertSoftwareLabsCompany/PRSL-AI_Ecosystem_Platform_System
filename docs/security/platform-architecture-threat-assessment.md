@@ -1,7 +1,6 @@
 # PRSL-AI Ecosystem Platform — Architecture-Level Threat Assessment
 
 - **Record:** SEC-TM-PLATFORM-001
-- **Version:** 1.0.0
 - **Status:** Architecture assessment complete; deployment-specific verification open
 - **Assessment type:** Architecture-level threat assessment based on documented ecosystem boundaries and supplied architecture context
 - **Assessment date:** 2026-12-25
