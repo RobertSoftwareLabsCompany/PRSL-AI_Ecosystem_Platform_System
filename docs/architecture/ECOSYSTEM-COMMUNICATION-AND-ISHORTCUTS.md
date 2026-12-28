@@ -85,7 +85,7 @@ The combined traceability composition is **250 catalogued entries** (238 + 12). 
 
 ## 8. Governance and unresolved decisions
 
-The internal baseline is v.RSL_iAMR1. It is distinct from public release v6.00.0 and Architectural Foundation vAFRSLI1.
+The internal architectural identification for this repository is v.RSL_iAMR1. It is an internal traceability reference, not a user-facing Platform version. It remains distinct from the historical Architectural Foundation identifier vAFRSLI1.
 
 Governance decisions D-01 through D-07 remain **open**. This document does not decide, close, or reinterpret them. Their authoritative descriptions and owners must remain in the governance decision register.
 
