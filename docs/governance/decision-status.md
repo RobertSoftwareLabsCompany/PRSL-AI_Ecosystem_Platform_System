@@ -71,4 +71,4 @@ The following decision identifiers remain open and must not be closed, merged, r
 
 The authoritative decision descriptions, owners, options, and evidence must be preserved in the governance decision register. This status list does not invent or infer their subject matter.
 
-Internal architectural traceability baseline: v.RSL_iAMR1.
+
