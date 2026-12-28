@@ -27,23 +27,23 @@ No suggested questions. Privacy by Default. Voice is Accessibility.
 - [x] Greeting and self-knowledge in Presence Mode, no permission needed
 - [x] Live audio (listening → thinking → speaking), hands-free
 - [x] Composer + opens only Photos / Videos / Camera / Files
-- [ ] Every iApp capability reachable by natural language in conversation
+- [x] Every iApp capability reachable by natural language in conversation
 - [ ] Multi-intent in one sentence, executed in order with authorization
 
 ### iNext (Tasks / Notes / Next)
 - [x] Three layers with context
-- [ ] "Remind me to…" / "add a task…" creates in the right layer
-- [ ] "What is next?" answers from context: overdue, due soon, moment
+- [x] "Remind me to…" / "add a task…" creates in the right layer
+- [x] "What is next?" answers from context: overdue, due soon, moment
 - [ ] Related records from other iApps shown by relation, not by folder
 
 ### iCalendar
 - [x] Mini calendar in iSpace, today highlighted
-- [ ] "Dentist tomorrow at 3" creates the event with schema date/time
+- [x] "Dentist tomorrow at 3" creates the event with schema date/time
 - [ ] Conflict awareness: same-day records related across iApps
 
 ### iAlarms
 - [x] Stopwatch / Countdown / Alarms
-- [ ] "Wake me at 7" / "timer 10 minutes" by voice and text
+- [x] "Wake me at 7" / "timer 10 minutes" by voice and text
 - [ ] Due alarms reconcile into notifications, never claimed as OS alarms
 
 ### iMemory
@@ -93,5 +93,5 @@ No suggested questions. Privacy by Default. Voice is Accessibility.
 
 ### Cross-repository rhythm
 - [x] Contextual iApps reflected in product, platform, public repo
-- [ ] This Improvements list reflected in all repositories, incl. i.F.M
+- [x] This Improvements list reflected in all repositories, incl. i.F.M
 - [ ] Each completed item checked here and mirrored everywhere
