@@ -52,7 +52,13 @@ put a life at risk because of that privacy. Intelligent danger perception
 may show only the necessary emergency card to rescuers or doctors.
 - [x] iHealth iApp: blood type, allergies, conditions, medications,
       emergency contact; person decides content and emergency visibility
-- [ ] Danger perception mechanisms that surface only the card, never iSpace
+- [ ] All danger-perception modalities, each with prior consent, on-device:
+      emergency card reachable without unlocking (rescuer sees only the
+      card); impact + fall + immobility sensitivity; sound (crash then
+      silence, no interaction); voice call-out "Are you okay?" before acting;
+      no response in seconds shows the card full-screen and alerts the
+      emergency contact. Perception is never surveillance; native device
+      sensors are required for locked-device detection.
 
 ### iMemory
 - [x] Auto-generated draft, editable, saved only when the person orders
