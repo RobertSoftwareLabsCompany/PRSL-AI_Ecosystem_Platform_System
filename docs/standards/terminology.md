@@ -64,4 +64,4 @@ These statements are not interchangeable:
 Changes to canonical entity names or definitions require an accepted ADR and updates to affected documents. Search the repository for prior terms before changing a canonical name.
 
 
-Internal architectural traceability baseline: v.RSL_iAMR1. It is distinct from public v6.00.0 and Foundation ID vAFRSLI1.
+Internal architectural identification: v.RSL_iAMR1. This identifier is used for internal repository traceability; it is not a user-facing Platform version. It remains distinct from the historical Architectural Foundation identifier vAFRSLI1.
