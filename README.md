@@ -8,8 +8,6 @@ A human-centered technology ecosystem developed by Robert Software Labs.
 
 The **PRSL-AI Ecosystem Platform** is the modular technology platform developed and governed by **Robert Software Labs (RSL)**. This repository is the public architectural and technical source for the platform, its shared foundations, standards, integration boundaries, and documented ecosystem relationships.
 
-**Internal architectural identification:** `v.RSL_iAMR1` — an internal traceability identifier for this repository, not a user-facing Platform version.
-
 The ecosystem exists to create technology that places the human first.
 
 **Constitutional invariant: Accessibility and Inclusion with Privacy by Default.**
