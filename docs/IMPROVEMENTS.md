@@ -126,3 +126,12 @@ world. Baseline context (Robert Araújo, 2026-12-28):
 - [x] Contextual iApps reflected in product, platform, public repo
 - [x] This Improvements list reflected in all repositories, incl. i.F.M
 - [ ] Each completed item checked here and mirrored everywhere
+
+### Web research (before Generative Experience)
+Robert Araújo, 2026-12-28: before Generative Experience, teach iRiel AI
+to research on the Web — synthesize the search, optimize it, display in
+the conversation window with links: Learn more and Sources. Connection
+only for open searches/research; personal context never leaves without
+per-execution consent; results attributed to their sources.
+- [ ] Web research Skill: recognize, search, synthesize, optimize
+- [ ] Conversation display with Learn more and Sources links
