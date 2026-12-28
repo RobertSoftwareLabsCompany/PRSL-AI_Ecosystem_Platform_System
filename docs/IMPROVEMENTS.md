@@ -81,8 +81,16 @@ No suggested questions. Privacy by Default. Voice is Accessibility.
 - [ ] English display iMedia (Portuguese iMídias), internal ID stable
 - [ ] Attachments from conversation land in the right collection
 
-### Generative Experience
+### i.F.Ms (iRiel Foundation Models) — two layers
+Generative Experience lives inside the i.F.Ms session, never as a separate
+world. Baseline context (Robert Araújo, 2026-12-28):
+- **i.F.Ms Presence Mode** — Classic iRiel AI: no generative-AI inference,
+  yet complete, executing all internal, intelligent and multimodal
+  capabilities on-device.
+- **i.F.Ms Generative Experience** — Glow Up iRiel AI: generation and
+  creation powers on-device.
 - [x] Canonical About text; honest Disabled/Enabled toggle in iSpace
+- [ ] Platform: Generative Experience section inside the i.F.Ms session
 - [ ] Choose iRiel Foundation Models Generative Experience package later
 - [ ] NLU separates Generative Experience intent from Presence Mode
 
