@@ -106,4 +106,4 @@ The following rules apply:
 
 For iRiel AI, Maestro Resonance remains product-specific orchestration. iShortcuts can deliver approved messages, workflow events, and discovered capability descriptions to the iRiel boundary; Maestro and the applicable iRiel authorities decide what happens next.
 
-Internal traceability baseline: v.RSL_iAMR1. The baseline is distinct from public release versions and the Architectural Foundation identifier vAFRSLI1.
+
