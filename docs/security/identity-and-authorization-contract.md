@@ -1,7 +1,6 @@
 # Identity and Authorization Contract
 
 - Status: Proposed
-- Version: 0.1.0
 - Approval: Pending security and architecture authority review
 
 ## Purpose
