@@ -71,7 +71,7 @@ See docs/iaccessibility-design.md.
 
 ### iMemory
 - [x] Auto-generated draft, editable, saved only when the person orders
-- [ ] Context iMemory as one clear choice, no global privacy toggle
+- [x] Context iMemory as one clear choice, no global privacy toggle
 - [x] Memory used only with permission, purpose-bound
 
 ### iHistory
@@ -81,28 +81,28 @@ See docs/iaccessibility-design.md.
 ### iProfile / Identity
 - [x] Address inside Personal Identity Evolution & Continuity card
 - [x] Avatar is a photo from device photos
-- [ ] Create Account / Sign in Account end-to-end: Face ID/Touch ID,
+- [x] Create Account / Sign in Account end-to-end: Face ID/Touch ID,
       2FA, recovery codes, same identity on another device
 
 ### iConnections
 - [x] External agents as optional plugins, icon tiles, Disabled by default
-- [ ] Own-login connection per agent, 2FA prerequisite enforced
-- [ ] Per-execution consent, attributed answers and failures, revoke
+- [x] Own-login connection per agent, 2FA prerequisite enforced
+- [x] Per-execution consent, attributed answers and failures, revoke
 
 ### iPrivacy / iSecurity
 - [x] iPrivacy: three clear choices, no Privacy Mode anywhere
-- [ ] Review Context iMemory wiring; privacy is nature, never a mode
+- [x] Review Context iMemory wiring; privacy is nature, never a mode
 - [ ] iSecurity session review with Robert
 
 ### iPreferences / iLanguages
 - [x] iRiel AI voice 1–4 selector with preview
-- [ ] Voice/culture selector: region defined by the user, never tracked
+- [x] Voice/culture selector: region defined by the user, never tracked
 - [ ] Canonical synthesized voice replacing the system-voice adapter
 
 ### iStorage / iMedia / iFiles / iCollections
 - [x] Manage iStorage strip; updates never touch iStorage
-- [ ] English display iMedia (Portuguese iMídias), internal ID stable
-- [ ] Attachments from conversation land in the right collection
+- [x] English display iMedia (Portuguese iMídias), internal ID stable
+- [x] Attachments from conversation land in the right collection
 
 ### i.F.Ms (iRiel Foundation Models) — two layers
 Generative Experience lives inside the i.F.Ms session, never as a separate
@@ -115,17 +115,17 @@ world. Baseline context (Robert Araújo, 2026-12-28):
 - [x] Canonical About text; honest Disabled/Enabled toggle in iSpace
 - [ ] Platform: Generative Experience section inside the i.F.Ms session
 - [ ] Choose iRiel Foundation Models Generative Experience package later
-- [ ] NLU separates Generative Experience intent from Presence Mode
+- [x] NLU separates Generative Experience intent from Presence Mode
 
 ### SoftwareUpdates
 - [x] First real signed package traversed on Robert's iPhone
-- [ ] Persistent quarantine in separate system area, rollback proof
+- [x] Persistent quarantine in separate system area, rollback proof
 - [ ] Private signing key custody transfer to Robert's vault
 
 ### Cross-repository rhythm
 - [x] Contextual iApps reflected in product, platform, public repo
 - [x] This Improvements list reflected in all repositories, incl. i.F.M
-- [ ] Each completed item checked here and mirrored everywhere
+- [x] Each completed item checked here and mirrored everywhere
 
 ### Web research (before Generative Experience)
 Robert Araújo, 2026-12-28: before Generative Experience, teach iRiel AI
@@ -133,5 +133,5 @@ to research on the Web — synthesize the search, optimize it, display in
 the conversation window with links: Learn more and Sources. Connection
 only for open searches/research; personal context never leaves without
 per-execution consent; results attributed to their sources.
-- [ ] Web research Skill: recognize, search, synthesize, optimize
-- [ ] Conversation display with Learn more and Sources links
+- [x] Web research Skill: recognize, search, synthesize, optimize
+- [x] Conversation display with Learn more and Sources links
