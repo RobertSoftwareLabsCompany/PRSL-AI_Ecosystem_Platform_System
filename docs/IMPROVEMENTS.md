@@ -46,6 +46,14 @@ No suggested questions. Privacy by Default. Voice is Accessibility.
 - [x] "Wake me at 7" / "timer 10 minutes" by voice and text
 - [ ] Due alarms reconcile into notifications, never claimed as OS alarms
 
+### iHealth
+Obligation (Robert Araújo, 2026-12-28): iRiel AI is private, and must never
+put a life at risk because of that privacy. Intelligent danger perception
+may show only the necessary emergency card to rescuers or doctors.
+- [x] iHealth iApp: blood type, allergies, conditions, medications,
+      emergency contact; person decides content and emergency visibility
+- [ ] Danger perception mechanisms that surface only the card, never iSpace
+
 ### iMemory
 - [x] Auto-generated draft, editable, saved only when the person orders
 - [ ] Context iMemory as one clear choice, no global privacy toggle
