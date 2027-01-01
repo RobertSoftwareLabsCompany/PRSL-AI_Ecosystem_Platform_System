@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://github.com/RobertSoftwareLabsCompany/PRSL-AI_Ecosytem_Platform_System/blob/main/docs/governance/assurance-register.schema.json",
+  "$id": "https://github.com/RobertSoftwareLabsCompany/PRSL-AI_Ecosystem_Platform_System/blob/main/docs/governance/assurance-register.schema.json",
   "title": "PRSL-AI Assurance Register",
   "type": "object",
   "additionalProperties": false,

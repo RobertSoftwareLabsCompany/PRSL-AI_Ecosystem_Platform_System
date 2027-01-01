@@ -13,6 +13,6 @@ them as unimplemented.
 - Lists order by relevance: overdue, due soon, recent; done last.
 - Context never reads memory without permission, never suggests questions,
   and never authorizes execution by itself. Recognition is intelligence;
-  execution needs the person, orchestrated by iRiel AI through Maestro
+  execution needs the person, coordinated privately inside iRiel AI
   Resonance and iShortcuts in conversation.
 - iRiel AI commit: a8dbcf8cd774e90405adea42af0d5aaa7a449af0 (153 tests).

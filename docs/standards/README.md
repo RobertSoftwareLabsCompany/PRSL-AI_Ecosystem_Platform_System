@@ -2,7 +2,7 @@
 
 ## Scope
 
-The PRSL-AI Ecosystem Platform uses shared standards and domain definitions to support consistent architecture and interoperability across independent systems.
+A PRSL-AI Ecosystem Platform uses shared standards and domain definitions to support consistent architecture and interoperability across independent systems.
 
 The canonical area label is **ADP Standards**. The expansion of ADP, the formally delegated authority, and institutional approval of the governance charter remain unconfirmed; this repository does not invent them.
 

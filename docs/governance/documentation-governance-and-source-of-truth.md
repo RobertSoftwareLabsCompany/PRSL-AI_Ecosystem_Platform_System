@@ -2,7 +2,7 @@
 
 ## 1. Purpose
 
-This policy defines how the Robert Software Labs (RSL) Notion knowledge base and the PRSL-AI Ecosystem Platform GitHub repository remain aligned without duplicating responsibilities or creating competing sources of truth.
+This policy defines how the Robert Software Labs, Inc. (RSL) Notion knowledge base and the PRSL-AI Ecosystem Platform GitHub repository remain aligned without duplicating responsibilities or creating competing sources of truth.
 
 ## 2. System responsibilities
 
@@ -20,7 +20,7 @@ Notion records the authoritative decision context and governance state. A propos
 
 ### GitHub — versioned technical specification and implementation evidence
 
-The PRSL-AI Ecosystem Platform repository is the version-controlled technical source for:
+A PRSL-AI Ecosystem Platform repository is the version-controlled technical source for:
 - Normative platform architecture and technical specifications.
 - Interfaces, schemas, contracts, terminology, and standards documents.
 - Security, contribution, and repository policies.
@@ -69,9 +69,9 @@ Do not infer Implemented or Validated from an accepted decision, a documentation
 
 ## 6. Scope and independence
 
-This policy governs the relationship between the RSL Notion knowledge base and this PRSL-AI Ecosystem Platform repository. It does not make this repository the implementation source for independent products such as Agent PRSL-AI or iRiel AI. Their own repositories and product specifications remain authoritative for their implementation and release state.
+This policy governs the relationship between the RSL Notion knowledge base and this A PRSL-AI Ecosystem Platform repository. It does not make this repository the implementation source for independent products such as Agent PRSL-AI or iRiel AI. Their own repositories and product specifications remain authoritative for their implementation and release state.
 
-Canonical names must remain consistent. Use only the canonical iApps terminology for applications integrated into the iRiel experience.
+Canonical names must remain consistent. Use only the canonical iApps terminology for applications integrated into the iRiel AI experience.
 
 ## 7. Current alignment references
 

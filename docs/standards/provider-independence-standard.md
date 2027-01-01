@@ -53,7 +53,7 @@ This standard explicitly excludes:
 
 Downloading or installing software, model artifacts, or updates is a separate acquisition lifecycle. Acquisition must be explicit, integrity-checked, user-authorized where applicable, and must not create a network dependency in the runtime. Once installed, supported execution must remain local and must not require an active network connection.
 
-Independent products retain their own identity, state, runtime, policy, and lifecycle. iRiel AI remains an independent Personal Intelligence Environment. Its capabilities belong to iRiel; local models and platform APIs are replaceable implementation resources. Basic iRiel functionality must not require an external provider, account, or network connection.
+Independent products retain their own identity, state, runtime, policy, and lifecycle. iRiel AI remains an independent Personal Intelligence Environment. Its capabilities belong to iRiel AI; local models and platform APIs are replaceable implementation resources. Basic iRiel AI functionality must not require an external provider, account, or network connection.
 
 ## 3. Normative language and terms
 
@@ -223,7 +223,7 @@ No exception may override **Accessibility and Inclusion with Privacy by Default*
 
 This public repository publishes the proposed architecture, standards, decision records, and machine-readable contract schema. It does not contain the executable RPCA runtime, private adapter implementations, runtime test suite, demo programs, or private build configuration.
 
-The executable implementation is maintained in the designated private PRSL-AI Ecosystem Platform repository. Its implementation status, CI results, security findings, and modality-specific conformance must be evaluated there by authorized maintainers. This public repository does not independently verify or certify those results.
+The executable implementation is maintained in the designated private A PRSL-AI Ecosystem Platform repository. Its implementation status, CI results, security findings, and modality-specific conformance must be evaluated there by authorized maintainers. This public repository does not independently verify or certify those results.
 
 The presence of a capability identifier, modality value, schema, or proposed standard does not establish that an implementation exists. In particular, text, image, audio, video, structured-data, streaming, and tool-invocation support must each be demonstrated by an eligible adapter and conformance evidence before being described as implemented or available.
 

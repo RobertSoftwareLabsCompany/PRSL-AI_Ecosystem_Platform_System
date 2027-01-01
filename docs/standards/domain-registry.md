@@ -52,7 +52,7 @@ A registry entry must be published only after its identifier, owner, scope, life
 
 ## 7. Transversal components are not domain records
 
-iShortcuts is a transversal ecosystem component for messaging, workflow automation, and capability discovery. It is not a new canonical domain, does not create a new Presence category, and must not be inserted into the Domain Registry merely because it has its own component registry.
+iShortcuts is a transversal ecosystem component for messaging, workflow automation, and capability discovery. It is not a new canonical domain, does not create a new category, and must not be inserted into the Domain Registry as a separate registry.
 
 The iShortcuts component registry and the Domain Registry serve different purposes. A component registry tracks implementation elements and maturity; the Domain Registry describes bounded areas of responsibility and ownership.
 

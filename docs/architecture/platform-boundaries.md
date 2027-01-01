@@ -2,7 +2,7 @@
 
 ## 1. Platform responsibility
 
-The PRSL-AI Ecosystem Platform provides shared technological foundations to systems that choose to integrate with it.
+A PRSL-AI Ecosystem Platform provides shared technological foundations to systems that choose to integrate with it.
 
 The platform is responsible for platform-level architecture, modular infrastructure, orchestration foundations, shared capabilities, integration contracts, interoperability standards, and platform security boundaries.
 
@@ -12,7 +12,7 @@ It does not absorb the internal product logic, identity, state, runtime, or life
 
 ### Agent PRSL-AI
 
-Agent PRSL-AI is an independent intelligent agent and platform ambassador. Its use of platform capabilities is governed by explicit interfaces and authorization.
+Agent PRSL-AI is an independent intelligent agent and Public Ambassador. Its use of platform capabilities is governed by explicit interfaces and authorization.
 
 The platform must not depend on the Agent for its own operation.
 
@@ -24,7 +24,7 @@ The Agent is not an internal dependency of iRiel AI.
 
 ### iApps and i.F.Ms
 
-iApps are intelligent applications within the iRiel experience. i.F.Ms are the iRiel foundation-model domain. Neither is a generic platform module category.
+iApps are intelligent applications within the iRiel AI experience. i.F.Ms are the iRiel AI foundation-model domain. Neither is a generic platform module category.
 
 ## 3. Shared foundations
 
@@ -53,9 +53,9 @@ The platform must not make a particular provider, vendor, account, cloud, or ext
 
 A provider adapter does not gain authority over the identity, policies, memory, or lifecycle of the system using it.
 
-## 5. iRiel independence
+## 5. iRiel AI independence
 
-iRiel AI retains ownership of its personal identity, memory, continuity, local state, product runtime, and internal orchestration. The platform may provide applicable shared foundations only through documented and authorized contracts. Agent PRSL-AI is not a mandatory intermediary for iRiel. Basic iRiel functionality must not require account creation or an external provider connection.
+iRiel AI retains ownership of its personal identity, memory, continuity, local state, product runtime, and internal orchestration. The platform may provide applicable shared foundations only through documented and authorized contracts. Agent PRSL-AI is not a mandatory intermediary for iRiel AI. Basic iRiel AI functionality must not require account creation or an external provider connection.
 
 ## 6. Integration conditions
 

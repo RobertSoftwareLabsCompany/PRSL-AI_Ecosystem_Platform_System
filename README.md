@@ -1,157 +1,175 @@
- [![Documentation Validation](https://github.com/RobertSoftwareLabsCompany/PRSL-AI_Ecosytem_Platform_System/actions/workflows/docs-validation.yml/badge.svg)](https://github.com/RobertSoftwareLabsCompany/PRSL-AI_Ecosytem_Platform_System/actions/workflows/docs-validation.yml)
+<div align="center">
 
-# PRSL-AI Ecosystem Platform
+<img src="assets/rsl-emblem.jpg" alt="Robert Software Labs, Inc. emblem" width="180" />
 
-A human-centered technology ecosystem developed by Robert Software Labs.
-
-## Overview
-
-The **PRSL-AI Ecosystem Platform** is the modular technology platform developed and governed by **Robert Software Labs (RSL)**. This repository is the public architectural and technical source for the platform, its shared foundations, standards, integration boundaries, and documented ecosystem relationships.
-
-The ecosystem exists to create technology that places the human first.
-
-**Constitutional invariant: Accessibility and Inclusion with Privacy by Default.**
+# A PRSL-AI Ecosystem Platform
 
 **Human First. Privacy By Default. Technology Adapters.**
 
-Accessibility, inclusion, and privacy are architectural invariants. They are not optional features or provider-dependent capabilities.
+Hi. Welcome. This is the public letter of Robert Software Labs, Inc.
+Short sentences. Clear pictures. One idea at a time.
 
-## Canonical ecosystem identity
+[![Documentation Validation](https://github.com/RobertSoftwareLabsCompany/PRSL-AI_Ecosystem_Platform_System/actions/workflows/docs-validation.yml/badge.svg)](https://github.com/RobertSoftwareLabsCompany/PRSL-AI_Ecosystem_Platform_System/actions/workflows/docs-validation.yml)
+![Languages](https://img.shields.io/badge/languages-17%20%C2%B7%2026%20variants-2563eb)
+![License](https://img.shields.io/badge/license-proprietary-7c3aed)
 
-| Entity | Designation | Responsibility |
-|---|---|---|
-| Organization | Robert Software Labs (RSL) | Institutional governance, research, engineering, and architectural stewardship |
-| Ecosystem | PRSL-AI | The broader human-centered technology ecosystem |
-| Technology platform | PRSL-AI Ecosystem Platform | Modular platform foundations, infrastructure, orchestration, shared capabilities, standards, and contracts |
-| Independent agent | Agent PRSL-AI — Powered by Robert Software Labs | Intelligent agent and platform ambassador |
-| Personal intelligence environment | iRiel AI — System Software & Personal Intelligence Environment | Independent personal intelligence environment |
-| Intelligent applications | iApps | Applications integrated into the iRiel AI experience |
-| Foundation models | i.F.Ms | iRiel Foundation Models and associated intelligence capabilities |
+[Start here](#start-here) · [The center](#the-center) · [Languages](#languages) · [Voice](#voice) · [History](#history) · [Documents](#documents)
 
-These entities have distinct identities and responsibilities. The PRSL-AI Ecosystem Platform is the platform; Agent PRSL-AI is the agent. They are not interchangeable.
+</div>
 
-## Ecosystem architecture
+> [!NOTE]
+> Came here from the Platform? You are in the right place.
+> This repository is the public letter. The Platform itself — with the
+> interactive guide at `/guide` and Resources — is the living product.
+
+## Start here
+
+| Who | What it is |
+|---|---|
+| **Robert Software Labs, Inc.** | The organization. Research, engineering, governance. |
+| **A PRSL-AI Ecosystem Platform** | The technology ecosystem. The broad public door. |
+| **Agent PRSL-AI** | The Public Ambassador. He welcomes visitors and guides them. |
+| **iRiel AI** | The center. A Personal Intelligence Environment and System Software, living on the person's device. |
+| **iApps** | Intelligent applications inside iRiel AI — iContacts, iHealth, iMemory, iMedia, iTranslate, iSearch, and more. Proper names, never translated. |
+| **i.F.Ms** | iRiel Foundation Models — the deterministic foundation of frameworks, intents, schemas, skills, knowledge, and entities. |
+
+One truth, said calmly: **iRiel AI and the iApps are not AI.**
+They are intelligent-system technologies. iRiel AI Classic is complete on
+the device, with no generative inference. iRiel AI Glow Up is an optional
+creative switch in iSpace, on the device, only when the person says so.
+
+## The center
+
+The center is iRiel AI — not the Platform. The Platform surrounds it.
+Agent PRSL-AI stands at the door.
 
 ```mermaid
 flowchart TB
-    RSL["Robert Software Labs<br/>Organization · Governance · Research · Engineering"]
-    PLATFORM["PRSL-AI Ecosystem Platform<br/>Core · Infrastructure · Orchestration<br/>Shared Capabilities · Standards · Contracts"]
-    AGENT["Agent PRSL-AI<br/>Powered by Robert Software Labs"]
-    IRIEL["iRiel AI<br/>System Software & Personal Intelligence Environment"]
-    IAPPS["iApps"]
-    IFMS["i.F.Ms"]
-
-    RSL --> PLATFORM
-    PLATFORM -. "Optional, authorized contracts" .-> AGENT
-    PLATFORM -. "Applicable shared foundations and contracts" .-> IRIEL
-    IRIEL --> IAPPS
-    IRIEL --> IFMS
+    RSL["Robert Software Labs, Inc.<br/>Organization"]
+    subgraph ECO["A PRSL-AI Ecosystem Platform — the broad public door"]
+        AGENT["Agent PRSL-AI<br/>Public Ambassador"]
+        CORE["PRSL-AI Core AI<br/>Core of the Platform"]
+        CENTER["iRiel AI<br/>Personal Intelligence Environment<br/>System Software · on the person's device"]
+        IAPPS["iApps"]
+        IFMS["i.F.Ms"]
+        CENTER --- IAPPS
+        CENTER --- IFMS
+        CORE -. "communicate in harmony,<br/>without colliding" .- CENTER
+        AGENT -. "welcomes and guides" .- CENTER
+    end
+    RSL --> ECO
 ```
 
-This is a logical architecture, not a deployment diagram. It does not claim that every component or integration is implemented.
+The PRSL-AI Core AI is the Core of the Platform, and it appears here.
+The private interior of iRiel AI is protected and is never described in
+public documents. The two systems communicate in harmony, without colliding.
 
-### Architectural separation
+> A diagram is not proof of an implementation. Every claim in this
+> repository declares its honest state.
 
-- **RSL** governs, researches, and engineers the ecosystem.
-- **The Platform** provides modular shared technological foundations.
-- **Agent PRSL-AI** is an independent agent and is not the Platform Core or a prerequisite for platform operation.
-- **iRiel AI** is an independent personal intelligence environment. It may share applicable foundations and contracts while retaining its own identity, personal state, runtime, tests, and release lifecycle.
-- **iApps** belong to the iRiel experience.
-- **i.F.Ms** identify the foundation-model domain within the iRiel architecture.
-- **Maestro Resonance** belongs to iRiel's product-specific intelligence orchestration architecture; it is not a PRSL-AI Platform Core component.
+<details>
+<summary><strong>Principles — tap to open</strong></summary>
 
-Independent systems interoperate through explicit interfaces and authorized contracts. Integration does not merge their identities or internal product logic.
+- **Accessibility is architecture**, not a feature. From the first second, with no account.
+- **Privacy is nature, never a mode.** Personal memory stays in iSpace, on the device. Nothing leaves without explicit order and consent, every single time.
+- **Recognizing an intent never authorizes an action.**
+- **Capability discovery is not authorization.** Connectivity is not consent.
+- **Continuity is Smart Synchronization** — device to device, between the person's own devices. No cloud. No backup. A deletion synchronizes as a deletion.
+- **iShortcuts** is the transversal messenger inside one single system of 250 entries (238 + 12) — no separate registry, no isolated boundary.
+- **External services are optional plugins** (iConnections), with the person's own account and consent per execution. iRiel AI stays in charge.
 
-## Platform responsibilities
+</details>
 
-The PRSL-AI Ecosystem Platform provides the architectural foundations for:
+## Languages
 
-- Platform Core architecture.
-- Modular infrastructure and reusable capabilities.
-- Orchestration foundations.
-- Integration interfaces and contracts.
-- Interoperability standards and domain definitions.
-- Platform-level security boundaries.
-- Architectural versioning and evolution.
+Two matrices, one ecosystem.
 
-The platform does not own the internal product logic, identity, personal state, or lifecycle of independent products that integrate with it. Product-specific orchestration such as iRiel's Maestro Resonance remains within the product boundary.
+| | A PRSL-AI Ecosystem Platform | iRiel AI |
+|---|---|---|
+| Role | The broad public door | The deep matrix, complete on the device |
+| Support | Much wider language support, growing outward | **17 languages · 26 variants, proven today** |
+| Rule | An announced language is truly translated, or declared under construction | Everything exists in every language — that is accessibility |
 
-## Constitutional principles
+**Region, language, and variant are three independent choices** — declared
+by the person, never inferred from one another. "United States — Español"
+is two truths at once. Where you are is not your home, not your nationality,
+and not your language.
 
-### Accessibility and inclusion
+Hebrew is decided as the 18th language of iRiel AI and is under
+construction. Until it is proven, we never claim it exists.
 
-Accessibility and inclusion shape architecture, interaction models, interfaces, and capability design from the beginning.
+<details>
+<summary><strong>The 17 languages · 26 variants — tap to open</strong></summary>
 
-### Privacy by Default
+English US · English GB · Português BR · Português PT · Spanish ES ·
+Spanish MX · Chinese CN · Chinese TW · French FR · French CA ·
+German DE · German AT · Italian IT · Italian CH · Japanese · Korean ·
+Arabic SA · Arabic EG · Russian · Hindi · Dutch NL · Dutch BE · Polish ·
+Turkish · Swedish · Indonesian.
 
-Personal information remains under appropriate human control. Connectivity or technical capability does not by itself authorize data disclosure.
+A variant is a culture, not just a dictionary. Proper names — iRiel AI,
+iSpace, iApps, iShortcuts, iConnections, iMedia — are never translated.
 
-### Human autonomy
+</details>
 
-Technology serves people. Intelligent systems and automation must respect human control and decision-making.
+## Voice
 
-### Provider independence
+iRiel AI speaks like a calm companion sitting beside you. Never above you.
+Never rushing you.
 
-Capabilities belong to their respective systems, not to external providers. Providers are replaceable resources isolated behind adapters or equivalent boundaries.
+> "What are you like?"
+> *"I'm an Orb shaped a bit like a pill 💊 — transparent, colorless glass,
+> with plasma waves crossing through it, moving all the time.
+> The color lives only in the plasma."*
 
-### Modularity and interoperability
+> "Where does my data go?"
+> *"Nowhere. Literally nowhere. Everything stays right here on your
+> device, inside your own private iSpace."*
 
-Components have clear responsibilities and documented interfaces. Independent systems can interoperate without surrendering their identities or lifecycles.
+Zero jargon. Breathable sentences. One idea at a time. At your speed.
+The full rules live in the Official Voice & Tone Guidelines of the house.
 
-## Integration and security boundaries
+## History
 
-- Capability discovery is not authorization.
-- Connectivity is not consent.
-- Capability availability is not permission.
-- Integrations are optional by default and governed by explicit contracts.
-- External providers must not become the owners of system identity, policy, memory, or continuity.
-- Data exchange must be limited to the documented purpose and authorized scope.
+<div align="center">
+<img src="assets/agent-orb.webp" alt="Agent PRSL-AI Orb — amorphous, iridescent" width="220" />
+<img src="assets/iriel-orb.webp" alt="iRiel AI Orb — transparent glass, plasma waves" width="220" />
+</div>
 
-## Documentation
+| When | What happened |
+|---|---|
+| Origin | A person, a nomadic life, and systems that kept mistaking "where I am" for "who I am". iRiel AI was born from that frustration. |
+| Foundation | Human First. Privacy By Default. Technology Adapters. Accessibility from the first second, with no account. |
+| 2026-12 | iApps grow their own intelligence. iTranslate reaches thousands of entries. Smart Synchronization is born. |
+| 2027-01-01 | Calm voice in presence, in 17 languages. Official Voice & Tone Guidelines. Two matrices, one ecosystem. This letter. |
 
-Start with the [documentation index](docs/README.md). Run the [Documentation Validation workflow](.github/workflows/docs-validation.yml) to verify internal Markdown links, heading anchors, JSON Schema structure, and the assurance register. The [documentation governance and source-of-truth policy](docs/governance/documentation-governance-and-source-of-truth.md) defines how Notion and GitHub stay aligned. The [Notion architecture hub](https://app.notion.com/p/441724bfc15d8120930cc3bceb832097) holds architecture knowledge and governance records. The [documentation gap register](docs/governance/documentation-gap-register.md) identifies unresolved specifications and the evidence required to close them.
+*"I know what it feels like to be excluded. My duty is to make sure
+no one ever feels that way."* — Robert Araújo, founder
+
+## Documents
+
+Start with the [documentation index](docs/README.md).
 
 | Area | Document |
 |---|---|
 | Architecture | [Ecosystem architecture](docs/architecture/ecosystem-architecture.md) |
-| Governance | [ADP Standards Governance Charter](docs/standards/adp-standards-governance.md) |
-| Governance | [Assurance Register](docs/governance/assurance-register.json) |
-| Governance | [Documentation gap register](docs/governance/documentation-gap-register.md) |
-| Standards | [Domain Registry](docs/standards/domain-registry.md) |
-| Security | [Platform Architecture Threat Assessment](docs/security/platform-architecture-threat-assessment.md) |
-| Security | [Threat Control Verification Matrix](docs/security/threat-control-verification-matrix.md) |
-| Legal / IP | [Intellectual Property and Publication Policy](docs/legal/intellectual-property-and-publication-policy.md) |
-| Legal / IP | [Third-Party Materials Register](docs/legal/third-party-materials-register.md) |
+| Architecture | [Communication and iShortcuts](docs/architecture/ECOSYSTEM-COMMUNICATION-AND-ISHORTCUTS.md) |
+| Governance | [Constitutional principles](docs/governance/constitutional-principles.md) |
+| Standards | [Terminology](docs/standards/terminology.md) |
+| Accessibility | [iAccessibility design](docs/iaccessibility-design.md) |
+| History | [Institutional history](docs/institutional/history-and-institutional-foundation.md) |
 
-## Repository operation
-
-- [Contributing](CONTRIBUTING.md) explains the documentation change and review process.
-- [Security policy](SECURITY.md) explains how to report a suspected vulnerability.
-- See [License](License) for the repository's stated proprietary licensing terms.
-
-## Evidence and implementation status
-
-This repository distinguishes confirmed architectural decisions, formal specifications, implemented code, tested behavior, and validated outcomes.
-
-A diagram, directory, proposal, or documentation statement is not proof of an implementation. Components must be described as implemented only when source code or configuration can be inspected. Tests and validation claims require corresponding evidence.
-
-The documentation describes architectural direction and requirements; it does not claim that a production Platform Core, orchestration runtime, integration gateway, Domain Registry implementation, or complete security engine currently exists.
-
-## Repository scope
-
-This repository documents the PRSL-AI Ecosystem Platform and its applicable ecosystem-level architecture.
-
-Product-specific implementation details, runtime code, personal state, and release processes remain governed by the respective product repositories and specifications. Shared foundations do not erase independent product boundaries.
-
-## Intellectual property
-
-This repository is publicly accessible under the **Robert Software Labs Proprietary License (RSL-PL 1.1)**.
-
-Public accessibility does not grant unrestricted permission to reproduce, modify, redistribute, sublicense, or commercially exploit protected materials. Third-party components remain subject to their respective licenses.
-
-See [License](License), [Copyright Notice](COPYRIGHT.md), [Trademark Notice](TRADEMARKS.md), and the [Intellectual Property and Public Publication Policy](docs/legal/intellectual-property-and-publication-policy.md) for the stated terms and outstanding verification requirements.
+Interactive version: the `docs/index.html` page in this repository
+(GitHub Pages) — Orb, clickable map, region/language/variant explorer,
+and the voice dialogues, all touchable.
 
 ---
 
-**Robert Software Labs**  
-*Human First. Privacy By Default. Technology Adapters.*
+<div align="center">
+
+**Robert Software Labs, Inc.**
+Human First. Privacy By Default. Technology Adapters.
+
+Proprietary license — see [LICENSE](LICENSE). Trademarks — see [TRADEMARKS.md](TRADEMARKS.md).
+
+</div>

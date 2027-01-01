@@ -11,7 +11,7 @@ ADRs make architectural change reviewable. They do not replace specifications, i
 Create an ADR when a change affects one or more of the following:
 
 - System identity, ownership, or responsibility boundaries.
-- Platform Core or shared component boundaries.
+- PRSL-AI Core AI or shared component boundaries.
 - Public contracts, schemas, APIs, or registry formats.
 - Dependency direction or provider isolation.
 - Security, privacy, accessibility, or inclusion invariants.
@@ -60,7 +60,7 @@ Create new records under `docs/governance/decisions/` using the filename pattern
 - Status: Proposed
 - Date: YYYY-MM-DD
 - Decision owner: [role or authority]
-- Scope: [platform, agent, iRiel, or cross-system]
+- Scope: [platform, agent, iRiel AI, or cross-system]
 
 ## Context
 

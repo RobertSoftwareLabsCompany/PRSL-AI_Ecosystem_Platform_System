@@ -3,7 +3,7 @@
 - **Status:** Proposed
 - **Date:** 2026-12-25
 - **Decision owner:** RSL architecture authority (designation and approval pending)
-- **Scope:** Robert Software Labs systems adopting the standard; initial repository scope is PRSL-AI Ecosystem Platform
+- **Scope:** Robert Software Labs systems adopting the standard; initial repository scope is A PRSL-AI Ecosystem Platform
 
 ## Context
 

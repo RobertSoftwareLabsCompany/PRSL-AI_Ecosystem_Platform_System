@@ -1,7 +1,7 @@
-# Platform Core Specification
+# PRSL-AI Core AI Specification
 
 - Status: Proposed
-- Scope: PRSL-AI Ecosystem Platform only
+- Scope: A PRSL-AI Ecosystem Platform only
 - Approval: Pending RSL architecture authority review
 
 ## Purpose
@@ -18,7 +18,7 @@ Define a minimal platform-owned Core boundary without absorbing independent prod
 
 ## Explicit non-goals
 - Own Agent PRSL-AI identity, runtime, memory, or policies.
-- Own iRiel AI identity, personal state, memory, continuity, runtime, iApps, i.F.Ms, or Maestro Resonance.
+- Own iRiel AI identity, personal state, memory, continuity, runtime, iApps, i.F.Ms, or its private interior.
 - Become a universal identity provider, credential vault, or account prerequisite.
 - Require an external AI provider or model.
 - Treat discovery, connectivity, or registration as authorization.
@@ -64,7 +64,7 @@ Default deny; authenticate at the owning system boundary; authorize each operati
 7. Module failure does not mark unrelated healthy modules failed.
 8. Sensitive fields are excluded from logs.
 9. Shutdown rejects new work and uses a bounded drain.
-10. iRiel and Agent product state remain outside Core ownership.
+10. iRiel AI and Agent product state remain outside Core ownership.
 
 ## Decisions required
 Approving authority; library/process/service deployment form; descriptor schema; supported runtime; health and event contracts; threat model and isolation guarantees.

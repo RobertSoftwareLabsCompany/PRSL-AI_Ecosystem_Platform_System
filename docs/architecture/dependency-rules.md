@@ -10,8 +10,8 @@ It is a platform-level boundary specification. It does not prescribe the interna
 
 | Layer | Entity | Authority |
 |---|---|---|
-| Institutional | Robert Software Labs (RSL) | Governance, research, engineering stewardship, and approval of ecosystem direction |
-| Platform | PRSL-AI Ecosystem Platform | Shared platform foundations, platform contracts, standards, and platform security boundaries |
+| Institutional | Robert Software Labs, Inc. (RSL) | Governance, research, engineering stewardship, and approval of ecosystem direction |
+| Platform | A PRSL-AI Ecosystem Platform | Shared platform foundations, platform contracts, standards, and platform security boundaries |
 | Agent | Agent PRSL-AI — Powered by Robert Software Labs | Its own agent identity, capabilities, runtime, policies, and lifecycle |
 | Personal environment | iRiel AI — System Software & Personal Intelligence Environment | Its own personal identity, state, continuity, runtime, and product lifecycle |
 | Product applications | iApps | Their dedicated application responsibilities within iRiel AI |
@@ -31,21 +31,21 @@ The following rules apply:
 6. A product must not require Agent PRSL-AI merely because both are part of the same ecosystem.
 7. The platform must not require a particular external provider, model vendor, cloud, or user account as a universal prerequisite.
 
-## 4. iRiel boundary
+## 4. iRiel AI boundary
 
 iRiel AI remains an independent personal intelligence environment.
 
-Its product-specific architecture includes iApps and i.F.Ms. Product-specific orchestration, including Maestro Resonance, belongs to the iRiel architecture and must not be reclassified as a PRSL-AI Platform Core component.
+Its product-specific architecture includes iApps and i.F.Ms. Product-specific internal coordination belongs to iRiel AI alone, is private, and must not be reclassified as a component of the PRSL-AI Core AI.
 
-The PRSL-AI Platform may interoperate with iRiel only through an explicitly defined and authorized boundary. Shared standards or contracts do not transfer iRiel identity, memory, personal state, or runtime ownership to the platform.
+The PRSL-AI Platform may interoperate with iRiel AI only through an explicitly defined and authorized boundary. Shared standards or contracts do not transfer iRiel AI identity, memory, personal state, or runtime ownership to the platform.
 
-Basic iRiel functionality must not be made dependent on account creation or external provider connections. Any optional account, provider, or integration flow must remain an explicit user choice within the iRiel product boundary.
+Basic iRiel AI functionality must not be made dependent on account creation or external provider connections. Any optional account, provider, or integration flow must remain an explicit user choice within the iRiel AI product boundary.
 
 ## 5. Agent boundary
 
-Agent PRSL-AI is an independent intelligent agent and platform ambassador.
+Agent PRSL-AI is an independent intelligent agent and Public Ambassador.
 
-It may use platform capabilities through contracts. It is not the platform itself, does not own the platform's governance, and is not a required intermediary for iRiel.
+It may use platform capabilities through contracts. It is not the platform itself, does not own the platform's governance, and is not a required intermediary for iRiel AI.
 
 ## 6. Provider boundary
 
@@ -64,7 +64,7 @@ A provider must not become the authority for:
 The following patterns violate these boundaries:
 
 - A shared platform module importing private product implementation code.
-- An agent becoming a mandatory runtime dependency of the platform or iRiel without an approved contract.
+- An agent becoming a mandatory runtime dependency of the platform or iRiel AI without an approved contract.
 - A provider SDK becoming a domain-level public contract.
 - A registry entry being treated as permission to call a capability.
 - A shared database or storage service silently becoming the owner of independent product state.
@@ -104,6 +104,6 @@ The following rules apply:
 7. Failure or unavailability of an unrelated peer system must not disable local core functionality.
 8. iShortcuts must not become a mandatory cloud service or a remote execution fallback for iRiel AI Core responsibilities.
 
-For iRiel AI, Maestro Resonance remains product-specific orchestration. iShortcuts can deliver approved messages, workflow events, and discovered capability descriptions to the iRiel boundary; Maestro and the applicable iRiel authorities decide what happens next.
+For iRiel AI, internal coordination remains private product architecture. iShortcuts can deliver approved messages, workflow events, and discovered capability descriptions to the iRiel AI boundary; iRiel AI and the applicable authorities decide what happens next.
 
 

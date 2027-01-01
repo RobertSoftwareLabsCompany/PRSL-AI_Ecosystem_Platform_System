@@ -1,7 +1,7 @@
 # RPCA Capability Architecture
 
 - **Architecture:** RSL Platform Capability Architecture (RPCA)
-- **Platform placement:** PRSL-AI Ecosystem Platform
+- **Platform placement:** A PRSL-AI Ecosystem Platform
 - **Public document status:** Proposed architecture and publication boundary
 - **Executable implementation:** Maintained in the private platform repository; not included here
 - **Production conformance:** Not claimed

@@ -2,7 +2,7 @@
 
 - **Record:** IP-POLICY-001
 - **Status:** Documented policy model; rights-holder/legal approval pending
-- **Applies to:** PRSL-AI Ecosystem Platform public repository and original materials published through it
+- **Applies to:** A PRSL-AI Ecosystem Platform public repository and original materials published through it
 - **Existing license reference:** [RSL-PL 1.1](../../License)
 
 ## 1. Purpose

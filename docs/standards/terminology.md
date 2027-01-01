@@ -2,26 +2,26 @@
 
 ## 1. Purpose
 
-This glossary defines the canonical names and meanings used by PRSL-AI Ecosystem Platform documentation. Use these terms consistently in architecture diagrams, specifications, APIs, repository names, and public descriptions.
+This glossary defines the canonical names and meanings used by A PRSL-AI Ecosystem Platform documentation. Use these terms consistently in architecture diagrams, specifications, APIs, repository names, and public descriptions.
 
 ## 2. Institutional and ecosystem entities
 
 | Canonical term | Definition | Usage rule |
 |---|---|---|
-| Robert Software Labs (RSL) | The organization responsible for institutional governance, research, and engineering | Use for the organization, not the platform runtime |
+| Robert Software Labs, Inc. (RSL) | The organization responsible for institutional governance, research, and engineering | Use for the organization, not the platform runtime |
 | PRSL-AI Ecosystem | The broader human-centered technology ecosystem developed by RSL | Use for the ecosystem as a whole |
-| PRSL-AI Ecosystem Platform | The modular technology platform within the PRSL-AI Ecosystem | Refer to it as the Platform or the PRSL-AI Ecosystem Platform |
-| Agent PRSL-AI — Powered by Robert Software Labs | The independent intelligent agent and platform ambassador | Refer to it as the Agent or Agent PRSL-AI, not as the Platform |
+| A PRSL-AI Ecosystem Platform | The modular technology platform within the PRSL-AI Ecosystem | Refer to it as the Platform or the PRSL-AI Ecosystem Platform |
+| Agent PRSL-AI — Powered by Robert Software Labs | The independent intelligent agent and Public Ambassador | Refer to it as the Agent or Agent PRSL-AI, not as the Platform |
 
-## 3. iRiel entities
+## 3. iRiel AI entities
 
 | Canonical term | Definition | Usage rule |
 |---|---|---|
 | iRiel AI — System Software & Personal Intelligence Environment | The independent personal intelligence environment | Retain the full product designation in formal product references |
-| iApps | Intelligent applications integrated into the iRiel experience | Do not create an alternative application category |
-| i.F.Ms | iRiel Foundation Models | Use for the foundation-model domain within iRiel |
-| Maestro Resonance | iRiel intelligence orchestration architecture | Do not classify it as a PRSL-AI Platform component |
-| iShortcuts | The transversal PRSL-AI Ecosystem mechanism for messaging, workflow automation, and capability discovery; it maintains its own component registry without becoming an independent product or authority | Use for the ecosystem component; do not confuse it with an individual iShortcut invocation definition |
+| iApps | Intelligent applications integrated into the iRiel AI experience | Do not create an alternative application category |
+| i.F.Ms | iRiel Foundation Models | Use for the foundation-model domain within iRiel AI |
+| Internal coordination | Private product architecture of iRiel AI | Never described in public documents |
+| iShortcuts | The transversal PRSL-AI Ecosystem mechanism for messaging, workflow automation, and capability discovery; it lives inside the single 250-entry system (238 + 12), with no separate registry and no isolated boundary | Use for the ecosystem component; do not confuse it with an individual iShortcut invocation definition |
 | iShortcut | A governed invocation definition that resolves to an existing Intent, capability, Skill, or Workflow | Use the singular term for an invocation definition, not the ecosystem messenger |
 
 ## 4. Core architectural terms

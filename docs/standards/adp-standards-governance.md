@@ -18,8 +18,8 @@ The charter is a proposed governance specification. It becomes institutionally a
 
 The following responsibilities are established from the current ecosystem architecture:
 
-- **Robert Software Labs (RSL):** institutional governance, research, engineering, and architectural stewardship.
-- **PRSL-AI Ecosystem Platform:** shared platform architecture, interoperability foundations, standards structures, contracts, and platform-level security boundaries.
+- **Robert Software Labs, Inc. (RSL):** institutional governance, research, engineering, and architectural stewardship.
+- **A PRSL-AI Ecosystem Platform:** shared platform architecture, interoperability foundations, standards structures, contracts, and platform-level security boundaries.
 - **Agent PRSL-AI — Powered by Robert Software Labs:** an independent agent; it is not the Platform or the standards authority by virtue of being an agent.
 - **iRiel AI — System Software & Personal Intelligence Environment:** an independent personal intelligence environment with its own identity, state, runtime, memory, policies, and lifecycle.
 - **Independent systems:** retain their own ownership and authorization boundaries when interoperating through explicit contracts.
@@ -119,7 +119,7 @@ The following invariants apply to all proposed standards:
 - Capability availability is not permission.
 - Provider resources are replaceable and do not own system capabilities or identity.
 - Independent systems retain their identity, state, policy, and lifecycle.
-- iApps is the canonical application term within iRiel.
+- iApps is the canonical application term within iRiel AI.
 
 ## 9. Relationship to the Domain Registry
 

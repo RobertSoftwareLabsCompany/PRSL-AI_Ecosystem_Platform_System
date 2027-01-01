@@ -4,7 +4,7 @@
 
 Integration contracts define how independent systems may exchange information or invoke capabilities without merging their identities, internal logic, or lifecycles.
 
-The PRSL-AI Ecosystem Platform provides the architectural foundation for documented, modular, and interoperable integration.
+A PRSL-AI Ecosystem Platform provides the architectural foundation for documented, modular, and interoperable integration.
 
 ## 2. Contract principles
 

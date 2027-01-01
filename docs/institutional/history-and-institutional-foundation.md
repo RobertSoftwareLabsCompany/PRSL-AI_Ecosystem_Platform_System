@@ -47,7 +47,7 @@ The work evolved toward a modular technological ecosystem capable of supporting 
 This evolution can be understood through three conceptual stages:
 
 1. **Accessibility and Inclusion Platform** — the original human-centered mission, established around accessibility, inclusion, and privacy.
-2. **PRSL-AI Ecosystem Platform** — the expansion into a broader technological platform with shared foundations, modular architecture, and coordinated capabilities.
+2. **A PRSL-AI Ecosystem Platform** — the expansion into a broader technological platform with shared foundations, modular architecture, and coordinated capabilities.
 3. **Personal Intelligence Environment** — the evolution toward intelligent experiences organized around individual context, autonomy, privacy, and continuity.
 
 These stages represent the historical development of the vision. They do not imply that every future capability is currently implemented or commercially available.
@@ -75,9 +75,9 @@ Its institutional responsibilities include:
 
 RSL represents the institutional and organizational foundation behind its technological work. Its identity is broader than any individual product, platform, application, or artificial intelligence system.
 
-### 4.2. PRSL-AI Ecosystem Platform
+### 4.2. A PRSL-AI Ecosystem Platform
 
-The PRSL-AI Ecosystem Platform is the modular technology platform developed and governed by Robert Software Labs, Inc.
+A PRSL-AI Ecosystem Platform is the modular technology platform developed and governed by Robert Software Labs, Inc.
 
 It establishes the shared technological environment through which ecosystem capabilities, standards, architecture, infrastructure, and distinct experiences can evolve.
 
@@ -85,7 +85,7 @@ The Platform is not the public Agent, nor is it an individual product. Its purpo
 
 ### 4.3. Agent PRSL-AI — Powered by Robert Software Labs
 
-Agent PRSL-AI is the independent intelligent agent and public ambassador associated with the PRSL-AI Ecosystem Platform.
+Agent PRSL-AI is the independent intelligent agent and Public Ambassador of A PRSL-AI Ecosystem Platform.
 
 Its public responsibilities include:
 
@@ -109,7 +109,7 @@ Core-Systems represents a broader systems architecture and must not be reduced t
 
 Its architectural identity remains distinct from:
 
-- The PRSL-AI Ecosystem Platform as a whole.
+- A PRSL-AI Ecosystem Platform as a whole.
 - Agent PRSL-AI.
 - iRiel AI.
 - i.Riel Foundation Models (i.F.Ms).
@@ -251,7 +251,7 @@ The ecosystem recognizes an important distinction:
 
 Agent PRSL-AI is intended to communicate public institutional information. iRiel AI represents an independent Personal Intelligence Environment with its own product context and boundaries.
 
-The public Agent must not imply that it can inspect private iRiel information, personal memories, or user environments.
+The public Agent must not imply that it can inspect private iRiel AI information, personal memories, or user environments.
 
 Continuity must not become an excuse to merge otherwise independent identities, permissions, or information boundaries.
 
@@ -277,9 +277,9 @@ People should not be forced to reorganize their lives, identities, or abilities 
 
 Provider independence is an architectural direction, not a claim that every possible provider or integration is already supported.
 
-## 12. Coordination and Maestro Resonance
+## 12. Coordination
 
-Maestro Resonance represents a coordination and orchestration direction within the broader architectural vision.
+Coordination inside iRiel AI is private product architecture and is not described in public documents.
 
 It expresses the need to coordinate context, intent, capabilities, and execution while maintaining coherence across intelligent experiences.
 
@@ -294,11 +294,11 @@ Coordination must remain aligned with:
 - Capability independence.
 - Appropriate authorization.
 
-This public document intentionally describes Maestro Resonance at an institutional and conceptual level.
+This public document intentionally does not describe the private interior of iRiel AI.
 
 Internal identifiers, routing algorithms, private contracts, execution policies, and security mechanisms belong in dedicated engineering documentation.
 
-Maestro Resonance is associated with iRiel's product-specific intelligence orchestration architecture. It must not be presented as a PRSL-AI Platform Core component.
+Internal coordination belongs to iRiel AI alone. It must not be presented as a component of the PRSL-AI Core AI.
 
 ## 13. The Role of i.Riel Foundation Models (i.F.Ms)
 
@@ -306,7 +306,7 @@ Maestro Resonance is associated with iRiel's product-specific intelligence orche
 
 They are conceptually distinct from PRSL-AI Core-Systems and third-party model providers.
 
-Their purpose is to establish a native intelligence foundation aligned with the iRiel product direction.
+Their purpose is to establish a native intelligence foundation aligned with the iRiel AI product direction.
 
 The term i.F.Ms must not be interpreted as evidence that a complete proprietary model family has already been trained, released, or deployed.
 

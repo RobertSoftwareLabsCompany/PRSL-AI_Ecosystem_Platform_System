@@ -6,7 +6,7 @@ The following names are identified by the repository's current licensing materia
 - RSL
 - PRSL-AI
 - PRSL-AI Ecosystem
-- PRSL-AI Ecosystem Platform
+- A PRSL-AI Ecosystem Platform
 - Agent PRSL-AI
 - iRiel AI
 

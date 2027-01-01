@@ -1,7 +1,7 @@
 # iAccessibility — design first, calmly
 
 Robert Araújo, 2026-12-28. Accessibility is architecture, never an optional
-feature and never part of Generative Experience. iAccessibility is the one
+feature and never part of iRiel AI Glow Up. iAccessibility is the one
 session where the person adjusts how iRiel AI presents itself to them.
 Accessible without an account, without permission, from the first touch.
 
@@ -10,7 +10,7 @@ Accessible without an account, without permission, from the first touch.
 ### Voice
 - iRiel AI voice 1–4 selector with preview
 - Rhythm/pace adjustment; live audio always available
-- Voice is Presence Mode (i.F.Ms Presence Mode), complete without
+- Voice is iRiel AI Classic (iRiel AI Classic), complete without
   generative inference
 
 ### Vision

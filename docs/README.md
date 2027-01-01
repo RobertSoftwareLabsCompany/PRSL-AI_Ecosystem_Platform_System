@@ -1,4 +1,4 @@
-# PRSL-AI Ecosystem Platform Documentation
+# A PRSL-AI Ecosystem Platform Documentation
 
 This directory contains the architectural, governance, standards, integration, security, and intellectual-property documentation for the PRSL-AI Ecosystem Platform.
 
@@ -46,7 +46,7 @@ A confirmed architectural direction is not evidence of implementation. A propose
 
 ## Notion alignment
 
-The [Notion Architecture, Standards & Domain Registry hub](https://app.notion.com/p/441724bfc15d8120930cc3bceb832097) is the governance and architecture knowledge entry point. The [PRSL-AI Ecosystem Platform project record](https://app.notion.com/p/441724bfc15d81788ab8dab5ee15c902) links the project to its canonical GitHub repository and synchronized assurance status. GitHub remains the version-controlled technical source for specifications, contracts, schemas, and test evidence.
+The [Notion Architecture, Standards & Domain Registry hub](https://app.notion.com/p/441724bfc15d8120930cc3bceb832097) is the governance and architecture knowledge entry point. The [A PRSL-AI Ecosystem Platform project record](https://app.notion.com/p/441724bfc15d81788ab8dab5ee15c902) links the project to its canonical GitHub repository and synchronized assurance status. GitHub remains the version-controlled technical source for specifications, contracts, schemas, and test evidence.
 
 ## Automated validation
 
@@ -61,12 +61,12 @@ GitHub Actions runs the documentation checks on pushes, pull requests, and manua
 
 ## Canonical identity
 
-- **Organization:** Robert Software Labs (RSL)
+- **Organization:** Robert Software Labs, Inc. (RSL)
 - **Ecosystem:** PRSL-AI
-- **Technology platform:** PRSL-AI Ecosystem Platform
-- **Independent agent:** Agent PRSL-AI — Powered by Robert Software Labs
+- **Technology platform:** A PRSL-AI Ecosystem Platform
+- **Public Ambassador:** Agent PRSL-AI — Powered by Robert Software Labs
 - **Personal intelligence environment:** iRiel AI — System Software & Personal Intelligence Environment
-- **iRiel applications:** iApps
-- **iRiel foundation models:** i.F.Ms
+- **iRiel AI applications:** iApps
+- **iRiel AI foundation models:** i.F.Ms
 
 The terms identify distinct entities. See [Canonical Terminology](standards/terminology.md).

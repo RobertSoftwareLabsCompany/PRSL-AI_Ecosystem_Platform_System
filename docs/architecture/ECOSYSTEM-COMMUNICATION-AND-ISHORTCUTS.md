@@ -35,7 +35,7 @@ Systems must not implement uncontrolled all-to-all coupling. Producers publish v
 | Capability semantics and execution | Capability-owning system |
 | Identity and trust decisions | Identity Core / IdentityTrust |
 | Policy, permission, and consent decisions | Designated owning authorities |
-| iRiel intelligence routing and orchestration | Maestro Resonance within iRiel AI |
+| iRiel AI internal coordination | Private; not described publicly |
 | Privacy controls and disclosure boundaries | iPrivacy / owning privacy authority |
 | Technical protection | iSecurity / owning security authority |
 | Accessibility and inclusion | Each system, under ecosystem-wide requirements |
@@ -48,11 +48,11 @@ iShortcuts must not impersonate an identity authority, policy engine, consent au
 
 ## 5. iRiel AI boundary
 
-iRiel AI may use iShortcuts to receive ecosystem messages, discover available capabilities, and coordinate approved workflows. iRiel retains its own Core System, authorities, personal state, and product lifecycle.
+iRiel AI may use iShortcuts to receive ecosystem messages, discover available capabilities, and coordinate approved workflows. iRiel AI retains its own private interior, authorities, personal state, and product lifecycle.
 
-Maestro Resonance remains part of iRiel AI. iShortcuts can provide capability metadata and route an authorized handoff to the iRiel boundary; Maestro and the responsible iRiel authorities determine orchestration and authorization.
+Internal coordination remains private inside iRiel AI. iShortcuts can provide capability metadata and route an authorized handoff to the iRiel AI boundary; iRiel AI and its responsible authorities determine what happens next.
 
-The iRiel AI Core System remains on-device. The architecture does not introduce Cloud Core, Cloud Identity, Cloud Memory, or Cloud Continuity. There is no silent remote fallback for identity, context, memory, policy, planning, routing decisions, or canonical state. External adapters, where explicitly authorized, are bounded operations and never become the Core.
+iRiel AI remains on the person's device. The architecture does not introduce a cloud core, cloud identity, cloud memory, or cloud continuity. There is no silent remote fallback for identity, context, memory, policy, planning, routing decisions, or canonical state. External adapters, where explicitly authorized, are bounded operations and never become the PRSL-AI Core AI.
 
 iConnections remain optional and must not be prerequisites for iRiel AI's own core functions.
 
@@ -77,10 +77,10 @@ The message envelope carries references and scoped data; it does not transfer ow
 
 The current inventories are distinct:
 
-- Presence Mode: 238 identifiers across 15 categories.
+- One single system: 250 entries (238 + 12), with iShortcuts inside it — no separate registry, no isolated boundary.
 - iShortcuts: 12 separately registered components.
 
-The combined traceability composition is **250 catalogued entries** (238 + 12). This is an aggregate reporting total, not a merged registry, not a new 16th Presence category, and not proof that all entries are implemented or production-ready. Each registry retains its own schema, lifecycle, tests, and maturity evidence.
+The combined traceability composition is **250 catalogued entries** (238 + 12). iShortcuts lives inside this one system — no separate registry, no isolated boundary. The total is not proof that all entries are implemented or production-ready; each entry keeps its own maturity evidence.
 
 ## 8. Governance and unresolved decisions
 
@@ -101,7 +101,7 @@ A conforming integration must demonstrate:
 5. Bounded context and data minimization.
 6. Explicit timeout, retry, cancellation, replay, and failure behavior.
 7. No all-to-all coupling or mandatory unrelated-system dependency.
-8. No silent remote fallback for iRiel Core responsibilities.
+8. No silent remote fallback for iRiel AI responsibilities.
 9. Accessibility, inclusion, privacy, and security requirements enforced by the owning systems.
 10. Traceable evidence against the approved internal architecture baseline.
 

@@ -1,4 +1,4 @@
-# PRSL-AI Ecosystem Platform — Architecture-Level Threat Assessment
+# A PRSL-AI Ecosystem Platform — Architecture-Level Threat Assessment
 
 - **Record:** SEC-TM-PLATFORM-001
 - **Status:** Architecture assessment complete; deployment-specific verification open
@@ -20,11 +20,11 @@ No claim is made that any listed threat has been exploited or that a vulnerabili
 
 | Entity | Security responsibility in this assessment |
 |---|---|
-| Robert Software Labs (RSL) | Institutional governance and engineering authority; named operational security owner not confirmed |
-| PRSL-AI Ecosystem Platform | Platform contracts, shared foundations, interoperability boundaries, and platform-level controls |
+| Robert Software Labs, Inc. (RSL) | Institutional governance and engineering authority; named operational security owner not confirmed |
+| A PRSL-AI Ecosystem Platform | Platform contracts, shared foundations, interoperability boundaries, and platform-level controls |
 | Agent PRSL-AI — Powered by Robert Software Labs | Independent agent boundary; not a universal identity or authorization authority |
 | iRiel AI — System Software & Personal Intelligence Environment | Independent product boundary retaining identity, runtime, state, memory, policies, and lifecycle |
-| iApps and i.F.Ms | iRiel-owned application and foundation-model domains |
+| iApps and i.F.Ms | iRiel AI-owned application and foundation-model domains |
 | External providers | Optional replaceable resources reached only through explicit adapters/contracts and authorization |
 
 The platform repository is an architecture/documentation source. It does not establish a production runtime or a deployed service topology.
@@ -51,10 +51,10 @@ The platform repository is an architecture/documentation source. It does not est
 | TB-01 | Human → user-facing system | Intent, consent, identity/session input | Accessible interaction; no account prerequisite for ordinary basic functionality; explicit consent for protected operations |
 | TB-02 | Platform component → platform component | Capability request, descriptor, policy result | Authenticate the caller where required; validate contract; least privilege; default deny |
 | TB-03 | Platform ↔ Agent PRSL-AI | Authorized contract request/response | Agent identity is not universal authority; scope and purpose are explicit |
-| TB-04 | Platform ↔ iRiel AI | Applicable shared contract and authorized data | Product identity, personal state, memory, and policy remain iRiel-owned |
+| TB-04 | Platform ↔ iRiel AI | Applicable shared contract and authorized data | Product identity, personal state, memory, and policy remain iRiel AI-owned |
 | TB-05 | Adapter ↔ external provider | Provider request, response, metadata, credentials | Optional integration; provider output is untrusted; minimize fields; explicit authorization |
-| TB-06 | iRiel identity management ↔ credential vault | Identity proof versus credential items | Keep iauth.management separate from iVaultManagement; do not expose vault internals through identity APIs |
-| TB-07 | iRiel ↔ local/personal storage | Memory, files, preferences, history, encrypted vault items | User control, data minimization, encryption/key lifecycle where applicable; no silent provider transfer |
+| TB-06 | iRiel AI identity management ↔ credential vault | Identity proof versus credential items | Keep iauth.management separate from iVaultManagement; do not expose vault internals through identity APIs |
+| TB-07 | iRiel AI ↔ local/personal storage | Memory, files, preferences, history, encrypted vault items | User control, data minimization, encryption/key lifecycle where applicable; no silent provider transfer |
 | TB-08 | Discovery/registry → policy enforcement | Domain/capability metadata | Discovery is not authorization; validate provenance and independently evaluate policy |
 | TB-09 | Source/build environment → published artifact | Source, dependencies, workflow outputs, release metadata | Review provenance, pin dependencies, protect secrets, verify artifacts |
 | TB-10 | Security event producer → audit store | Security event metadata | Minimize personal data and secrets; protect integrity and access |
@@ -95,7 +95,7 @@ No actor is asserted to have accessed the system.
 |---|---|---|---|---|
 | TM-01 | Capability discovery is treated as permission | Unauthorized action or data access | Separate discovery from authorization; evaluate every request; default deny | Critical |
 | TM-02 | Confused deputy uses platform/agent authority for another principal | Cross-user or cross-system privilege escalation | Preserve original principal, audience, purpose, resource, and delegation chain | Critical |
-| TM-03 | Cross-system request reads or changes iRiel-owned identity/state/memory | Loss of privacy, autonomy, or product isolation | Product-owned authorization; explicit contract; field-level minimization; no shared implicit authority | Critical |
+| TM-03 | Cross-system request reads or changes iRiel AI-owned identity/state/memory | Loss of privacy, autonomy, or product isolation | Product-owned authorization; explicit contract; field-level minimization; no shared implicit authority | Critical |
 | TM-04 | Provider/adapter receives data merely because a connection exists | Unconsented disclosure | Connections optional; explicit operation-level consent; purpose limitation; minimum payload | Critical |
 | TM-05 | Provider response contains prompt injection, malformed data, or malicious payload | Unauthorized actions, data exfiltration, parser compromise | Treat external content as untrusted data; isolate instructions from data; validate schemas and output | High |
 | TM-06 | Identity management exposes credential-vault internals | Credential compromise and authority collapse | Separate iauth.management from iVaultManagement; narrow contracts; independent authorization | Critical |
@@ -191,5 +191,5 @@ Until supplied, deployment-specific fields remain explicitly Not Assessed rather
 - [Threat Modeling Baseline](threat-model.md)
 - [Identity and Authorization Contract](identity-and-authorization-contract.md)
 - [Threat Control Verification Matrix](threat-control-verification-matrix.md)
-- [iRiel credential-vault separation context](../architecture/platform-boundaries.md)
+- [iRiel AI credential-vault separation context](../architecture/platform-boundaries.md)
 - [Documentation gap register](../governance/documentation-gap-register.md)

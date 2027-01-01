@@ -84,10 +84,10 @@ It does not claim that software components, runtime security controls, legal rig
 - **Do not do:** Infer runtime readiness from public specifications, claim public CI validates private runtime code, or claim production AI, OS-level network isolation, or security certification without evidence.
 ## 5. Other gaps retained
 
-### G-02 — Platform Core specification
+### G-02 — PRSL-AI Core AI specification
 
 - **Status:** Partially addressed — proposal published; approval and runtime implementation remain open.
-- **Artifact:** [Platform Core Specification](../architecture/platform-core-specification.md).
+- **Artifact:** [PRSL-AI Core AI Specification](../architecture/platform-core-specification.md).
 - **Remaining:** Accept/revise the proposal, select runtime and descriptor contract, implement in the designated software repository, and validate executable behavior.
 
 ### G-03 — Domain Registry specification
@@ -118,8 +118,8 @@ It does not claim that software components, runtime security controls, legal rig
 
 - **Status:** Validated — expanded assurance CI passed on PR #2.
 - **Artifacts:** `scripts/validate_docs.py`, `tests/test_validate_docs.py`, `.github/workflows/docs-validation.yml`.
-- **Prior evidence:** [Documentation Validation run #11](https://github.com/RobertSoftwareLabsCompany/PRSL-AI_Ecosytem_Platform_System/actions/runs/51823608472) passed the original six-test suite.
-- **Current evidence:** [Documentation Validation run #15](https://github.com/RobertSoftwareLabsCompany/PRSL-AI_Ecosytem_Platform_System/actions/runs/51825399234) passed the expanded assurance workflow on PR #2, including the added assurance-register and evidence-path checks.
+- **Prior evidence:** [Documentation Validation run #11](https://github.com/RobertSoftwareLabsCompany/PRSL-AI_Ecosystem_Platform_System/actions/runs/51823608472) passed the original six-test suite.
+- **Current evidence:** [Documentation Validation run #15](https://github.com/RobertSoftwareLabsCompany/PRSL-AI_Ecosystem_Platform_System/actions/runs/51825399234) passed the expanded assurance workflow on PR #2, including the added assurance-register and evidence-path checks.
 - **Remaining:** None for the repository documentation validator. Product builds and runtime/security conformance remain outside its scope.
 - **Scope:** Documentation and assurance consistency only; not a product build or runtime test.
 
@@ -127,7 +127,7 @@ It does not claim that software components, runtime security controls, legal rig
 
 This repository does not claim:
 
-- A production Platform Core, capability resolver, or orchestration runtime.
+- A production PRSL-AI Core AI, capability resolver, or orchestration runtime.
 - A deployed integration gateway or AI/provider adapter.
 - A populated, machine-readable, normative Domain Registry.
 - A complete authentication or authorization engine.

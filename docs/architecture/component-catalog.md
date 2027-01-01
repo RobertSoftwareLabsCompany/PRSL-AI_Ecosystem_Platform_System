@@ -10,7 +10,7 @@ A catalog entry is not proof that a corresponding software module, service, or r
 
 | Area | Intended responsibility | Status in this repository |
 |---|---|---|
-| Platform Core | Shared platform-level contracts, lifecycle boundaries, and foundational coordination | Architectural responsibility documented; implementation not verified |
+| PRSL-AI Core AI | Shared platform-level contracts, lifecycle boundaries, and foundational coordination | Architectural responsibility documented; implementation not verified |
 | RSL Platform Capability Architecture (RPCA) | Capability-first contracts, modality negotiation, authorization-aware resolution, and replaceable implementation boundaries | Public architecture documented; executable implementation is maintained privately and is not disclosed or validated by this repository |
 | Modular infrastructure | Reusable platform infrastructure with explicit interfaces | Architectural responsibility documented; implementation not verified |
 | Platform orchestration | Coordination of platform-owned operations across platform components | Scope requires detailed specification; implementation not verified |
@@ -25,8 +25,8 @@ A catalog entry is not proof that a corresponding software module, service, or r
 |---|---|---|
 | Agent PRSL-AI | Agent PRSL-AI product | May consume platform capabilities through explicit contracts |
 | iRiel AI | iRiel AI product | May consume applicable shared foundations through explicit contracts |
-| iApps | iRiel AI product | Remain within the iRiel experience and product boundary |
-| i.F.Ms | iRiel AI product | Remain the foundation-model domain within iRiel |
+| iApps | iRiel AI product | Remain within the iRiel AI experience and product boundary |
+| i.F.Ms | iRiel AI product | Remain the foundation-model domain within iRiel AI |
 
 The platform catalog does not redefine these entities as platform modules.
 
@@ -34,9 +34,9 @@ The platform catalog does not redefine these entities as platform modules.
 
 The following are not platform component definitions:
 
-- iRiel's personal identity, memory, continuity, and local state.
-- iRiel's iApps and i.F.Ms internals.
-- Maestro Resonance, which belongs to iRiel's intelligence orchestration architecture.
+- iRiel AI's personal identity, memory, continuity, and local state.
+- iRiel AI's iApps and i.F.Ms internals.
+- The private interior of iRiel AI, which is never described in public documents.
 - Agent PRSL-AI's private agent runtime and internal capabilities.
 - Provider-specific model runtimes and credentials.
 
@@ -78,8 +78,8 @@ iShortcuts is shared ecosystem communication infrastructure, not an independent 
 
 The component communicates through explicit, versioned contracts. It does not own the capabilities it discovers, the workflows it coordinates, or the target execution results. Discovery, visibility, compatibility, and handoff are not authorization.
 
-The component may maintain its own registry and implementation lifecycle. That registry is separate from the Presence Mode taxonomy; registry separation does not imply architectural independence.
+The component lives inside the single 250-entry system (238 + 12). There is no separate registry and no isolated boundary.
 
-Maestro Resonance remains part of iRiel AI. iShortcuts does not replace product-specific orchestration or the identity, policy, consent, privacy, and security authorities of connected systems.
+Internal coordination remains private inside iRiel AI. iShortcuts does not replace product-specific orchestration or the identity, policy, consent, privacy, and security authorities of connected systems.
 
 

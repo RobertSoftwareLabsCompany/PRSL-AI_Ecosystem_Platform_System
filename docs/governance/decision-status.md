@@ -23,10 +23,10 @@ A single item can have multiple statuses. For example, an architectural directio
 The following are confirmed at the ecosystem architecture level:
 
 - Robert Software Labs is the institutional governance, research, and engineering organization.
-- PRSL-AI Ecosystem Platform is the modular technology platform.
-- Agent PRSL-AI is an independent intelligent agent and platform ambassador.
+- A PRSL-AI Ecosystem Platform is the modular technology platform.
+- Agent PRSL-AI is an independent intelligent agent and Public Ambassador.
 - iRiel AI is an independent System Software & Personal Intelligence Environment.
-- iApps are the current application designation within the iRiel experience.
+- iApps are the current application designation within the iRiel AI experience.
 - i.F.Ms identify the iRiel Foundation Models domain.
 - Accessibility and Inclusion with Privacy by Default is the constitutional invariant.
 - Human First. Privacy By Default. Technology Adapters. is the concise ecosystem principle.
@@ -38,7 +38,7 @@ The following are confirmed at the ecosystem architecture level:
 
 Unless separately specified and evidenced, this repository does not claim that the following are implemented:
 
-- Platform Core runtime or executable orchestration engine.
+- PRSL-AI Core AI runtime or executable orchestration engine.
 - A production integration gateway or service.
 - A complete ADP specification.
 - A machine-readable Domain Registry schema or populated registry.

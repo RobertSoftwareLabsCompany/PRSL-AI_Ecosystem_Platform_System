@@ -1,7 +1,7 @@
 # iRiel AI Improvements — session by session
 
 Canonical improvement list, reflected in every repository:
-iRiel AI product/runtime, PRSL-AI Ecosystem Platform, the public
+iRiel AI product/runtime, A PRSL-AI Ecosystem Platform, the public
 architecture repository, and the i.F.M Brain/Nucleus
 (I.f.M_components_artifacts_and_machine-learning).
 
@@ -14,7 +14,7 @@ them real, not to document them as unimplemented.
 
 Person speaks naturally → Intent recognized → Schema organizes entities →
 Context (moment, language/culture chosen by the person, existing records)
-→ iShortcuts carries the capability to the right iApp → Maestro Resonance
+→ iShortcuts carries the capability to the right iApp → private coordination inside iRiel AI
 orchestrates → Policy/Authorization when it touches the person →
 Traceable result in conversation.
 
@@ -25,7 +25,7 @@ No suggested questions. Privacy by Default. Voice is Accessibility.
 
 ### Conversation
 - [x] Seven dynamic Skill exemplars: choose, remind, guide, describe, read, accompany, move
-- [x] Greeting and self-knowledge in Presence Mode, no permission needed
+- [x] Greeting and self-knowledge in iRiel AI Classic, no permission needed
 - [x] Live audio (listening → thinking → speaking), hands-free
 - [x] Composer + opens only Photos / Videos / Camera / Files
 - [x] Every iApp capability reachable by natural language in conversation
@@ -101,21 +101,21 @@ See docs/iaccessibility-design.md.
 
 ### iStorage / iMedia / iFiles / iCollections
 - [x] Manage iStorage strip; updates never touch iStorage
-- [x] English display iMedia (Portuguese iMídias), internal ID stable
+- [x] iMedia in every language; proper names are never translated
 - [x] Attachments from conversation land in the right collection
 
 ### i.F.Ms (iRiel Foundation Models) — two layers
-Generative Experience lives inside the i.F.Ms session, never as a separate
+iRiel AI Glow Up lives inside the i.F.Ms session, never as a separate
 world. Baseline context (Robert Araújo, 2026-12-28):
-- **i.F.Ms Presence Mode** — Classic iRiel AI: no generative-AI inference,
+- **iRiel AI Classic** — iRiel AI Classic: no generative-AI inference,
   yet complete, executing all internal, intelligent and multimodal
   capabilities on-device.
-- **i.F.Ms Generative Experience** — Glow Up iRiel AI: generation and
+- **iRiel AI Glow Up** — iRiel AI Glow Up: generation and
   creation powers on-device.
 - [x] Canonical About text; honest Disabled/Enabled toggle in iSpace
-- [ ] Platform: Generative Experience section inside the i.F.Ms session
-- [ ] Choose iRiel Foundation Models Generative Experience package later
-- [x] NLU separates Generative Experience intent from Presence Mode
+- [ ] Platform: iRiel AI Glow Up section inside the i.F.Ms session
+- [ ] Choose iRiel Foundation Models iRiel AI Glow Up package later
+- [x] NLU separates iRiel AI Glow Up intent from iRiel AI Classic
 
 ### SoftwareUpdates
 - [x] First real signed package traversed on Robert's iPhone
@@ -127,8 +127,8 @@ world. Baseline context (Robert Araújo, 2026-12-28):
 - [x] This Improvements list reflected in all repositories, incl. i.F.M
 - [x] Each completed item checked here and mirrored everywhere
 
-### Web research (before Generative Experience)
-Robert Araújo, 2026-12-28: before Generative Experience, teach iRiel AI
+### Web research (before iRiel AI Glow Up)
+Robert Araújo, 2026-12-28: before iRiel AI Glow Up, teach iRiel AI
 to research on the Web — synthesize the search, optimize it, display in
 the conversation window with links: Learn more and Sources. Connection
 only for open searches/research; personal context never leaves without
